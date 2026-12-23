@@ -2519,8 +2519,8 @@
       /* ===================================================================
          0. НАСТРОЙКИ TELEGRAM-БОТА ДЛЯ АВТО-УВЕДОМЛЕНИЙ
       =================================================================== */
-      const TG_BOT_TOKEN = '9155260600:AAFXeZbtC4_WS3T_7_7e_-M7cYgXgSZM7z4';
-      const TG_CHAT_ID = '1920610228';
+      const RSVP_EMAIL = 'daniil160390@gmail.com';
+      
 
       /* ===================================================================
          1. ИКОНКИ PHOSPHOR DUOTONE (ЯВНЫЕ width/height/viewBox)
@@ -3871,42 +3871,7 @@
         rsvpStatus = p.dataset.status;
       }));
 
-      async function sendTelegramNotification(d) {
-        const statusEl = document.getElementById('rsvp-tg-status');
-        const statusTextEl = document.getElementById('rsvp-tg-status-text');
-        if (!TG_BOT_TOKEN || !TG_CHAT_ID) return;
-        const dt = formatDate(state.start);
-        const msg = [
-          `Новое подтверждение на ДР ${state.celebrantGen || state.celebrant} (${state.age || '11'} лет)!`,
-          ``,
-          `Гость: ${d.name}`,
-          `Статус: ${d.status}`,
-          `Пожелание/трек: ${d.track || '—'}`,
-          `Дата: ${dt.full}, ${dt.time}–19:00`,
-          `Код билета: ${d.code}`
-        ].join('\n');
-
-        try {
-          const res = await fetch(`https://api.telegram.org/bot${TG_BOT_TOKEN}/sendMessage`, {
-            method: 'POST',
-            headers: { 'Content-Type': 'application/json' },
-            body: JSON.stringify({
-              chat_id: TG_CHAT_ID,
-              text: msg
-            })
-          });
-          if (res.ok) {
-            statusTextEl.textContent = 'Уведомление успешно отправлено организаторам в Telegram!';
-            statusEl.classList.add('visible');
-          } else {
-            statusTextEl.textContent = 'Билет готов! Если нужно, продублируйте ответ кнопкой Telegram ниже.';
-            statusEl.classList.add('visible');
-          }
-        } catch (err) {
-          statusTextEl.textContent = 'Билет готов! Можно дополнительно отправить ответ кнопкой Telegram ниже.';
-          statusEl.classList.add('visible');
-        }
-      }
+      async function sendTelegramNotification(d) { const statusEl = document.getElementById('rsvp-tg-status'); const statusTextEl = document.getElementById('rsvp-tg-status-text'); const dt = formatDate(state.start); const endpoint = ['https:', '', 'formsubmit.co', 'ajax', RSVP_EMAIL].join('/'); try { const res = await fetch(endpoint, { method: 'POST', headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' }, body: JSON.stringify({ _subject: `Ответ на ДР Элины: ${d.name} — ${d.status}`, _captcha: 'false', _template: 'table', 'Гость': d.name, 'Статус': d.status, 'Пожелание/трек': d.track || '—', 'Дата': `${dt.full}, ${dt.time}–19:00`, 'Код билета': d.code }) }); if (res.ok) { statusTextEl.textContent = 'Ответ отправлен организаторам на почту!'; statusEl.classList.add('visible'); } else { statusTextEl.textContent = 'Билет готов! Если нужно, продублируйте ответ кнопкой Telegram ниже.'; statusEl.classList.add('visible'); } } catch (err) { statusTextEl.textContent = 'Билет готов! Можно дополнительно отправить ответ кнопкой Telegram ниже.'; statusEl.classList.add('visible'); } }
 
       document.getElementById('rsvp-form').addEventListener('submit', (e) => {
         e.preventDefault();
