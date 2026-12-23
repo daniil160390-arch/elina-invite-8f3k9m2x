@@ -2519,7 +2519,7 @@
       /* ===================================================================
          0. НАСТРОЙКИ TELEGRAM-БОТА ДЛЯ АВТО-УВЕДОМЛЕНИЙ
       =================================================================== */
-      const RSVP_EMAIL = '8dbffc86d6e09758fc2e3044761efb9d';
+      const FTM_KEY = '7RkVcrio9yHJ5560';
       
 
       /* ===================================================================
@@ -3871,7 +3871,7 @@
         rsvpStatus = p.dataset.status;
       }));
 
-      async function sendTelegramNotification(d) { const statusEl = document.getElementById('rsvp-tg-status'); const statusTextEl = document.getElementById('rsvp-tg-status-text'); const dt = formatDate(state.start); const endpoint = ['https:', '', 'formsubmit.co', 'ajax', RSVP_EMAIL].join('/'); try { const res = await fetch(endpoint, { method: 'POST', headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' }, body: JSON.stringify({ _subject: `Ответ на ДР Элины: ${d.name} — ${d.status}`, _captcha: 'false', _template: 'table', 'Гость': d.name, 'Статус': d.status, 'Пожелание/трек': d.track || '—', 'Дата': `${dt.full}, ${dt.time}–19:00`, 'Код билета': d.code }) }); if (res.ok) { statusTextEl.textContent = 'Ответ отправлен организаторам на почту!'; statusEl.classList.add('visible'); } else { statusTextEl.textContent = 'Билет готов! Если нужно, продублируйте ответ кнопкой Telegram ниже.'; statusEl.classList.add('visible'); } } catch (err) { statusTextEl.textContent = 'Билет готов! Можно дополнительно отправить ответ кнопкой Telegram ниже.'; statusEl.classList.add('visible'); } }
+      async function sendTelegramNotification(d) { const statusEl = document.getElementById('rsvp-tg-status'); const statusTextEl = document.getElementById('rsvp-tg-status-text'); const dt = formatDate(state.start); try { const res = await fetch('https://api.formtomail.ru/send', { method: 'POST', headers: { 'Authorization': `Bearer ${FTM_KEY}`, 'Content-Type': 'application/json' }, body: JSON.stringify({ title: `Ответ на ДР Элины: ${d.name} — ${d.status}`, body: { 'Гость': d.name, 'Статус': d.status, 'Пожелание / трек': d.track || '—', 'Дата': `${dt.full}, ${dt.time}–19:00`, 'Код билета': d.code } }) }); if (res.ok) { statusTextEl.textContent = 'Ответ успешно отправлен организаторам!'; statusEl.classList.add('visible'); } else { statusTextEl.textContent = 'Билет готов! Если нужно, продублируйте ответ кнопкой Telegram ниже.'; statusEl.classList.add('visible'); } } catch (err) { statusTextEl.textContent = 'Билет готов! Можно дополнительно отправить ответ кнопкой Telegram ниже.'; statusEl.classList.add('visible'); } }
 
       document.getElementById('rsvp-form').addEventListener('submit', (e) => {
         e.preventDefault();
