@@ -1,0 +1,4161 @@
+<!DOCTYPE html>
+<html lang="ru" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="robots" content="noindex, nofollow" />
+  <title>День рождения Элины — 11 лет</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,600&display=swap" rel="stylesheet" />
+  <style>
+    /* =====================================================================
+       1. ДИЗАЙН-ТОКЕНЫ И ТЕМЫ (СВЕТЛАЯ «ПЕРЛАМУТРОВОЕ НЕБО» / ТЁМНАЯ «НОЧНОЕ ДИСКО»)
+    ===================================================================== */
+    :root {
+      --font-serif: 'Playfair Display', Georgia, 'Times New Roman', serif;
+      --font-sans: 'Onest', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+
+      --bg-base: #F6F8FC;
+      --bg-gradient:
+        radial-gradient(62% 48% at 8% 6%, rgba(220, 238, 255, 0.92) 0%, rgba(220, 238, 255, 0) 70%),
+        radial-gradient(56% 44% at 94% 12%, rgba(236, 232, 255, 0.88) 0%, rgba(236, 232, 255, 0) 72%),
+        radial-gradient(58% 46% at 50% 96%, rgba(216, 236, 255, 0.65) 0%, rgba(246, 248, 252, 0) 74%),
+        linear-gradient(180deg, #F6F8FC 0%, #F2F6FC 52%, #F6F4FC 100%);
+
+      --surface: #FFFFFF;
+      --surface-soft: #F2F6FC;
+      --surface-elevated: rgba(255, 255, 255, 0.88);
+      --border: rgba(59, 116, 196, 0.14);
+      --border-strong: rgba(59, 116, 196, 0.28);
+
+      --text: #162032;
+      --text-secondary: #475569;
+
+      --accent-blue: #4C8BE0;
+      --accent-lav: #8378E8;
+      --silver: #C5D0DF;
+      --silver-soft: #E5ECF5;
+
+      --squircle-blue-bg: #EEF4FF;
+      --squircle-blue-border: rgba(76, 139, 224, 0.22);
+      --squircle-lav-bg: #F3F0FF;
+      --squircle-lav-border: rgba(131, 120, 232, 0.22);
+
+      --grad-accent: linear-gradient(135deg, #4C8BE0 0%, #8378E8 100%);
+      --grad-silver-text: linear-gradient(135deg, #1E3A5F 0%, #4C8BE0 42%, #8378E8 78%, #3B557D 100%);
+
+      --shadow-card: 0 12px 36px -12px rgba(76, 139, 224, 0.16);
+      --shadow-float: 0 22px 54px -18px rgba(45, 76, 128, 0.24);
+      --overlay-bg: rgba(22, 32, 50, 0.42);
+      --cover-bg:
+        radial-gradient(65% 55% at 20% 15%, rgba(220, 238, 255, 0.95) 0%, rgba(246, 248, 252, 0) 70%),
+        radial-gradient(60% 55% at 85% 85%, rgba(236, 232, 255, 0.92) 0%, rgba(246, 248, 252, 0) 70%),
+        #F6F8FC;
+
+      --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+      --ease-spring: cubic-bezier(0.34, 1.56, 0.64, 1);
+      --radius-card: 22px;
+      --radius-squircle: 14px;
+    }
+
+    html[data-theme="dark"] {
+      --bg-base: #0F172A;
+      --bg-gradient:
+        radial-gradient(62% 48% at 12% 8%, rgba(76, 139, 224, 0.24) 0%, rgba(15, 23, 42, 0) 70%),
+        radial-gradient(56% 44% at 88% 16%, rgba(131, 120, 232, 0.22) 0%, rgba(15, 23, 42, 0) 72%),
+        radial-gradient(58% 46% at 50% 95%, rgba(56, 112, 196, 0.16) 0%, rgba(15, 23, 42, 0) 74%),
+        linear-gradient(180deg, #0F172A 0%, #131D38 55%, #16213E 100%);
+
+      --surface: #1A2542;
+      --surface-soft: #223054;
+      --surface-elevated: rgba(26, 37, 66, 0.88);
+      --border: rgba(165, 195, 255, 0.16);
+      --border-strong: rgba(165, 195, 255, 0.30);
+
+      --text: #F1F5F9;
+      --text-secondary: #CBD5E1;
+
+      --accent-blue: #78B2FF;
+      --accent-lav: #AEA5FF;
+      --silver: #9FB2CE;
+      --silver-soft: #2A3A63;
+
+      --squircle-blue-bg: rgba(76, 139, 224, 0.18);
+      --squircle-blue-border: rgba(120, 178, 255, 0.28);
+      --squircle-lav-bg: rgba(131, 120, 232, 0.20);
+      --squircle-lav-border: rgba(174, 165, 255, 0.28);
+
+      --grad-silver-text: linear-gradient(135deg, #FFFFFF 0%, #A8D4FF 44%, #C4BAF5 82%, #E2E8F0 100%);
+
+      --shadow-card: 0 14px 38px -12px rgba(4, 9, 24, 0.55);
+      --shadow-float: 0 24px 60px -16px rgba(4, 9, 24, 0.72);
+      --overlay-bg: rgba(5, 10, 24, 0.68);
+      --cover-bg:
+        radial-gradient(65% 55% at 20% 15%, rgba(76, 139, 224, 0.28) 0%, rgba(15, 23, 42, 0) 70%),
+        radial-gradient(60% 55% at 85% 85%, rgba(131, 120, 232, 0.26) 0%, rgba(15, 23, 42, 0) 70%),
+        #0F172A;
+    }
+
+    /* =====================================================================
+       2. БАЗОВЫЙ СБРОС И ТЕКСТУРА ЖЕМЧУЖНОГО ЗЕРНА (ТОЛЬКО ЧЕРЕЗ body::before)
+    ===================================================================== */
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      overflow-x: clip;
+      -webkit-text-size-adjust: 100%;
+    }
+
+    body {
+      margin: 0;
+      padding: 0;
+      min-height: 100vh;
+      overflow-x: clip;
+      font-family: var(--font-sans);
+      font-size: 15.5px;
+      line-height: 1.55;
+      color: var(--text);
+      background-color: var(--bg-base);
+      background-image: var(--bg-gradient);
+      background-attachment: fixed;
+      transition: background-color 0.45s var(--ease-out), color 0.45s var(--ease-out);
+    }
+
+    body.lock-scroll {
+      overflow: hidden;
+    }
+
+    /* Едва заметная текстура жемчужного зерна без DOM-SVG */
+    body::before {
+      content: '';
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      z-index: 9999;
+      opacity: 0.025;
+      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+    }
+
+    img, svg, canvas {
+      max-width: 100%;
+    }
+
+    h1, h2, h3, h4, p {
+      margin: 0;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    button, input, textarea, select {
+      font-family: inherit;
+      color: inherit;
+    }
+
+    button {
+      cursor: pointer;
+      background: transparent;
+      border: none;
+      padding: 0;
+    }
+
+    .tabular {
+      font-variant-numeric: tabular-nums;
+    }
+
+    /* Фиксированный канвас конфетти */
+    #confetti-canvas {
+      position: fixed;
+      inset: 0;
+      width: 100vw;
+      height: 100vh;
+      pointer-events: none;
+      z-index: 300;
+    }
+
+    /* =====================================================================
+       3. СЕТКА, КАРТОЧКИ, КНОПКИ, ИКОНКИ И ТИПОГРАФИКА
+    ===================================================================== */
+    .container {
+      width: 100%;
+      max-width: 1080px;
+      margin: 0 auto;
+      padding: 0 18px;
+    }
+
+    @media (min-width: 640px) {
+      .container {
+        padding: 0 28px;
+      }
+    }
+
+    .section {
+      position: relative;
+      z-index: 3;
+      padding: 46px 0;
+    }
+
+    @media (min-width: 768px) {
+      .section {
+        padding: 68px 0;
+      }
+    }
+
+    .card {
+      background-color: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-card);
+      box-shadow: var(--shadow-card);
+      min-width: 0;
+    }
+
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 11.5px;
+      font-weight: 600;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--accent-blue);
+    }
+
+    .eyebrow-badge {
+      padding: 6px 13px;
+      border-radius: 999px;
+      background-color: var(--squircle-blue-bg);
+      border: 1px solid var(--squircle-blue-border);
+    }
+
+    .section-header {
+      margin-bottom: 26px;
+      max-width: 640px;
+    }
+
+    .section-title {
+      font-family: var(--font-serif);
+      font-weight: 700;
+      font-size: clamp(28px, 5vw, 40px);
+      line-height: 1.14;
+      letter-spacing: -0.02em;
+      color: var(--text);
+      margin-top: 8px;
+    }
+
+    .section-lead {
+      font-size: 15.5px;
+      color: var(--text-secondary);
+      margin-top: 10px;
+      line-height: 1.55;
+    }
+
+    .squircle {
+      width: 42px;
+      height: 42px;
+      flex-shrink: 0;
+      border-radius: var(--radius-squircle);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      background-color: var(--squircle-blue-bg);
+      border: 1px solid var(--squircle-blue-border);
+      color: var(--accent-blue);
+    }
+
+    .squircle.lav {
+      background-color: var(--squircle-lav-bg);
+      border-color: var(--squircle-lav-border);
+      color: var(--accent-lav);
+    }
+
+    .icon {
+      width: 20px;
+      height: 20px;
+      display: block;
+      flex-shrink: 0;
+    }
+
+    .icon-sm {
+      width: 17px;
+      height: 17px;
+      display: block;
+      flex-shrink: 0;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      min-height: 46px;
+      padding: 8px 20px;
+      border-radius: 999px;
+      font-size: 14.5px;
+      font-weight: 600;
+      white-space: normal;
+      text-align: center;
+      line-height: 1.25;
+      max-width: 100%;
+      transition: transform 0.25s var(--ease-spring), box-shadow 0.3s var(--ease-out), border-color 0.25s, background-color 0.25s;
+      touch-action: manipulation;
+    }
+
+    .btn:active {
+      transform: scale(0.97);
+    }
+
+    .btn-primary {
+      background: var(--grad-accent);
+      color: #FFFFFF;
+      box-shadow: 0 10px 24px -10px rgba(76, 139, 224, 0.58);
+    }
+
+    .btn-primary:hover {
+      box-shadow: 0 14px 28px -10px rgba(76, 139, 224, 0.72);
+      transform: translateY(-1px);
+    }
+
+    .btn-secondary {
+      background-color: var(--surface);
+      color: var(--text);
+      border: 1px solid var(--border-strong);
+    }
+
+    .btn-secondary:hover {
+      border-color: var(--accent-blue);
+      color: var(--accent-blue);
+    }
+
+    /* =====================================================================
+       4. ЭКРАН ОТКРЫТИЯ (ГЛЯНЦЕВАЯ ОБЛОЖКА)
+    ===================================================================== */
+    .cover {
+      position: fixed;
+      inset: 0;
+      z-index: 500;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+      background: var(--cover-bg);
+      overflow: hidden;
+      transition: opacity 0.65s var(--ease-out), visibility 0.65s;
+    }
+
+    .cover.is-opened {
+      opacity: 0;
+      visibility: hidden;
+      pointer-events: none;
+    }
+
+    .cover-bg-gif {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center;
+      z-index: 0;
+      pointer-events: none;
+    }
+
+    .cover-bg-overlay {
+      position: absolute;
+      inset: 0;
+      z-index: 1;
+      pointer-events: none;
+      background:
+        repeating-linear-gradient(
+          90deg,
+          rgba(255, 255, 255, 0.06) 0px,
+          rgba(255, 255, 255, 0.06) 3px,
+          rgba(168, 212, 255, 0.08) 3px,
+          rgba(168, 212, 255, 0.08) 7px,
+          rgba(242, 182, 198, 0.07) 7px,
+          rgba(242, 182, 198, 0.07) 10px
+        ),
+        radial-gradient(circle at 50% 42%, rgba(15, 23, 42, 0.24) 0%, rgba(15, 23, 42, 0.62) 100%),
+        linear-gradient(180deg, rgba(15, 23, 42, 0.36) 0%, rgba(22, 32, 50, 0.56) 100%);
+    }
+
+    .cover-ribbon-h,
+    .cover-ribbon-v {
+      position: absolute;
+      z-index: 1;
+      pointer-events: none;
+      background: linear-gradient(90deg, transparent, rgba(168, 212, 255, 0.36), rgba(196, 186, 245, 0.40), transparent);
+    }
+
+    .cover-ribbon-h {
+      left: 0;
+      right: 0;
+      top: 50%;
+      height: 18px;
+      transform: translateY(-50%);
+    }
+
+    .cover-ribbon-v {
+      top: 0;
+      bottom: 0;
+      left: 50%;
+      width: 18px;
+      transform: translateX(-50%);
+      background: linear-gradient(180deg, transparent, rgba(168, 212, 255, 0.32), rgba(196, 186, 245, 0.36), transparent);
+    }
+
+    .cover-card {
+      position: relative;
+      z-index: 2;
+      width: 100%;
+      max-width: 420px;
+      padding: 36px 26px;
+      border-radius: 28px;
+      background-color: rgba(255, 255, 255, 0.88);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border: 1px solid rgba(255, 255, 255, 0.65);
+      box-shadow: var(--shadow-float);
+      text-align: center;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 18px;
+    }
+
+    html[data-theme="dark"] .cover-card {
+      background-color: rgba(26, 37, 66, 0.86);
+      border-color: rgba(165, 195, 255, 0.28);
+    }
+
+    .btn-open-glow {
+      position: relative;
+      overflow: hidden;
+      min-height: 54px;
+      padding: 0 34px;
+      font-size: 16px;
+      background: linear-gradient(125deg, #4C8BE0 0%, #8378E8 38%, #E58CB4 72%, #4C8BE0 100%);
+      background-size: 260% 260%;
+      color: #FFFFFF;
+      border: 2px solid rgba(255, 255, 255, 0.85);
+      animation: open-btn-pulse 1.9s ease-in-out infinite, open-btn-grad 4.5s ease infinite;
+    }
+
+    .btn-open-glow::after {
+      content: '';
+      position: absolute;
+      top: -30%;
+      bottom: -30%;
+      left: 0;
+      width: 48%;
+      background: linear-gradient(110deg, transparent 0%, rgba(255, 255, 255, 0.72) 50%, transparent 100%);
+      transform: translateX(-160%) skewX(-18deg);
+      animation: open-btn-shimmer 2.1s ease-in-out infinite;
+      pointer-events: none;
+    }
+
+    @keyframes open-btn-pulse {
+      0%, 100% {
+        transform: scale(1);
+        box-shadow:
+          0 10px 26px -6px rgba(76, 139, 224, 0.75),
+          0 0 0 0 rgba(168, 212, 255, 0.78),
+          0 0 24px rgba(229, 140, 180, 0.45);
+      }
+      50% {
+        transform: scale(1.045);
+        box-shadow:
+          0 16px 38px -4px rgba(131, 120, 232, 0.88),
+          0 0 0 14px rgba(168, 212, 255, 0),
+          0 0 42px rgba(229, 140, 180, 0.82);
+      }
+    }
+
+    @keyframes open-btn-grad {
+      0% { background-position: 0% 50%; }
+      50% { background-position: 100% 50%; }
+      100% { background-position: 0% 50%; }
+    }
+
+    @keyframes open-btn-shimmer {
+      0% { transform: translateX(-160%) skewX(-18deg); }
+      65%, 100% { transform: translateX(320%) skewX(-18deg); }
+    }
+
+    .cover-seal {
+      width: 96px;
+      height: 96px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: radial-gradient(circle at 30% 25%, #FFFFFF 0%, #DCEEFF 48%, #C4BAF5 100%);
+      border: 2px solid rgba(255, 255, 255, 0.9);
+      box-shadow: 0 12px 30px -10px rgba(76, 139, 224, 0.42), inset 0 2px 6px rgba(255, 255, 255, 0.9);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .cover-seal::after {
+      content: '';
+      position: absolute;
+      inset: -40%;
+      background: linear-gradient(120deg, transparent 38%, rgba(255, 255, 255, 0.65) 50%, transparent 62%);
+      animation: seal-shimmer 3.8s ease-in-out infinite;
+    }
+
+    @keyframes seal-shimmer {
+      0% { transform: translateX(-60%) rotate(15deg); }
+      50%, 100% { transform: translateX(60%) rotate(15deg); }
+    }
+
+    .cover-seal-num {
+      position: relative;
+      z-index: 1;
+      font-family: var(--font-serif);
+      font-weight: 700;
+      font-size: 40px;
+      line-height: 1;
+      color: #1E3A5F;
+    }
+
+    .cover-title {
+      font-family: var(--font-serif);
+      font-weight: 700;
+      font-style: italic;
+      font-size: clamp(30px, 7vw, 38px);
+      line-height: 1.1;
+      background: var(--grad-silver-text);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+    }
+
+    .cover-for {
+      font-size: 15px;
+      color: var(--text-secondary);
+    }
+
+    /* =====================================================================
+       5. ПЛАВАЮЩАЯ ВЕРХНЯЯ ПАНЕЛЬ
+    ===================================================================== */
+    .topbar {
+      position: fixed;
+      top: 12px;
+      left: 0;
+      right: 0;
+      z-index: 120;
+      display: flex;
+      justify-content: center;
+      padding: 0 12px;
+      pointer-events: none;
+    }
+
+    .topbar-pill {
+      pointer-events: auto;
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      padding: 6px 8px;
+      border-radius: 999px;
+      background-color: var(--surface-elevated);
+      border: 1px solid var(--border-strong);
+      box-shadow: var(--shadow-card);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      max-width: 100%;
+    }
+
+    .tb-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      min-height: 36px;
+      padding: 0 10px;
+      border-radius: 999px;
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--text);
+      white-space: nowrap;
+      flex-shrink: 0;
+      transition: background-color 0.2s, color 0.2s;
+    }
+
+    .tb-btn:hover {
+      background-color: var(--squircle-blue-bg);
+      color: var(--accent-blue);
+    }
+
+    .tb-divider {
+      width: 1px;
+      height: 18px;
+      background-color: var(--border-strong);
+      flex-shrink: 0;
+    }
+
+    .tb-nav {
+      display: none;
+      align-items: center;
+      gap: 2px;
+    }
+
+    @media (min-width: 720px) {
+      .tb-nav {
+        display: inline-flex;
+      }
+    }
+
+    @media (max-width: 440px) {
+      .tb-label-hide {
+        display: none;
+      }
+      .tb-btn {
+        padding: 0 9px;
+      }
+    }
+
+    /* =====================================================================
+       6. ЛОПАЮЩИЕСЯ ВОЗДУШНЫЕ ШАРЫ (ФИКСИРОВАННЫЙ ДЕКОР ПО КРАЯМ)
+    ===================================================================== */
+    .balloon-field {
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      z-index: 2;
+      overflow: hidden;
+    }
+
+    .balloon {
+      position: absolute;
+      width: 54px;
+      height: 76px;
+      pointer-events: auto;
+      cursor: pointer;
+      opacity: 0.92;
+      transition: transform 0.25s var(--ease-spring), opacity 0.35s;
+      animation: float-b 6.5s ease-in-out infinite;
+    }
+
+    .balloon:hover {
+      transform: scale(1.08);
+    }
+
+    .balloon.popped {
+      transform: scale(1.45);
+      opacity: 0;
+      pointer-events: none;
+    }
+
+    .b-1 { left: 14px; top: 22%; animation-delay: 0s; }
+    .b-2 { left: 26px; top: 62%; animation-delay: -2.2s; }
+    .b-3 { right: 14px; top: 26%; animation-delay: -1.4s; }
+    .b-4 { right: 26px; top: 68%; animation-delay: -3.6s; }
+
+    @media (max-width: 1120px) {
+      .balloon-field {
+        display: none;
+      }
+    }
+
+    @keyframes float-b {
+      0%, 100% { transform: translateY(0) rotate(-3deg); }
+      50% { transform: translateY(-14px) rotate(3deg); }
+    }
+
+    /* =====================================================================
+       7. HERO-СЕКЦИЯ, 3D-ДИСКО-ШАР И ХРОМИРОВАННАЯ СОБАЧКА
+    ===================================================================== */
+    .hero {
+      position: relative;
+      z-index: 3;
+      padding: 96px 0 46px;
+    }
+
+    @media (min-width: 768px) {
+      .hero {
+        padding: 112px 0 64px;
+      }
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 28px;
+      align-items: center;
+    }
+
+    @media (min-width: 880px) {
+      .hero-grid {
+        grid-template-columns: minmax(0, 1.08fr) minmax(0, 0.92fr);
+        gap: 36px;
+      }
+    }
+
+    .hero-copy {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 14px;
+      min-width: 0;
+    }
+
+    .hero-title {
+      font-family: var(--font-serif);
+      font-weight: 700;
+      font-style: italic;
+      font-size: clamp(38px, 7.5vw, 62px);
+      line-height: 1.04;
+      letter-spacing: -0.025em;
+      background: var(--grad-silver-text);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+    }
+
+    .hero-age-row {
+      display: inline-flex;
+      align-items: baseline;
+      gap: 10px;
+    }
+
+    .hero-age {
+      font-family: var(--font-serif);
+      font-weight: 700;
+      font-size: clamp(54px, 11vw, 84px);
+      line-height: 0.92;
+      color: var(--accent-blue);
+    }
+
+    .hero-age-unit {
+      font-family: var(--font-serif);
+      font-style: italic;
+      font-size: clamp(24px, 4vw, 32px);
+      color: var(--text-secondary);
+    }
+
+    .hero-sub {
+      font-size: 16px;
+      line-height: 1.6;
+      color: var(--text-secondary);
+      max-width: 500px;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 6px;
+    }
+
+    .hero-stage {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+      min-width: 0;
+    }
+
+    .sphere-card {
+      position: relative;
+      padding: 24px 18px 18px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 12px;
+      overflow: hidden;
+    }
+
+    .sphere-glow {
+      position: absolute;
+      inset: 10% 15%;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(168, 212, 255, 0.45), rgba(196, 186, 245, 0.25) 55%, transparent 75%);
+      filter: blur(22px);
+      opacity: 0.25;
+      pointer-events: none;
+      transition: opacity 0.3s;
+    }
+
+    .sphere-wrap {
+      position: relative;
+      z-index: 1;
+      width: 240px;
+      height: 240px;
+      max-width: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    @media (min-width: 520px) {
+      .sphere-wrap {
+        width: 270px;
+        height: 270px;
+      }
+    }
+
+    #disco-sphere {
+      width: 100%;
+      height: 100%;
+      display: block;
+      cursor: grab;
+      touch-action: none;
+    }
+
+    #disco-sphere:active {
+      cursor: grabbing;
+    }
+
+    .sphere-hint {
+      position: relative;
+      z-index: 1;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--text-secondary);
+      text-align: center;
+    }
+
+    .dog-card {
+      padding: 16px 18px;
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      cursor: pointer;
+      user-select: none;
+      overflow: hidden;
+      transition: transform 0.25s var(--ease-spring), border-color 0.25s;
+    }
+
+    @media (max-width: 420px) {
+      .dog-card {
+        padding: 14px 12px;
+        gap: 10px;
+      }
+      .dog-stage,
+      .dog-svg {
+        width: 96px;
+        height: 78px;
+      }
+      .dog-title {
+        font-size: 16.5px;
+      }
+    }
+
+    .dog-card:hover {
+      border-color: var(--accent-lav);
+    }
+
+    .dog-card.petting .dog-svg {
+      animation: dog-bounce 0.45s var(--ease-spring);
+    }
+
+    .dog-card.petting .dog-tail {
+      transform-origin: 58px 118px;
+      animation: tail-wag 0.45s ease-in-out;
+    }
+
+    @keyframes dog-bounce {
+      0% { transform: scale(1, 1); }
+      35% { transform: scale(1.08, 0.91); }
+      70% { transform: scale(0.96, 1.05); }
+      100% { transform: scale(1, 1); }
+    }
+
+    @keyframes tail-wag {
+      0%, 100% { transform: rotate(0deg); }
+      25% { transform: rotate(-16deg); }
+      65% { transform: rotate(14deg); }
+    }
+
+    .dog-stage {
+      position: relative;
+      width: 126px;
+      height: 102px;
+      flex-shrink: 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .dog-svg {
+      display: block;
+      width: 126px;
+      height: 102px;
+    }
+
+    .dog-sparkle {
+      position: absolute;
+      pointer-events: none;
+      animation: spark-pop 0.72s var(--ease-out) forwards;
+    }
+
+    @keyframes spark-pop {
+      0% { opacity: 1; transform: translate(0, 0) scale(0.6); }
+      100% { opacity: 0; transform: translate(var(--tx, 0), var(--ty, -24px)) scale(1.25); }
+    }
+
+    .dog-info {
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+      flex: 1;
+      min-width: 0;
+    }
+
+    .dog-title {
+      font-family: var(--font-serif);
+      font-weight: 700;
+      font-size: 19px;
+      line-height: 1.2;
+      color: var(--text);
+      overflow-wrap: break-word;
+    }
+
+    .dog-msg {
+      font-size: 14px;
+      color: var(--accent-lav);
+      font-weight: 500;
+      overflow-wrap: break-word;
+    }
+
+    .dog-counter {
+      display: inline-flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin-top: 2px;
+      font-size: 12.5px;
+      font-weight: 600;
+      color: var(--text-secondary);
+    }
+
+    /* =====================================================================
+       8. ДЕТАЛИ ПРАЗДНИКА И ЖИВОЙ ТАЙМЕР
+    ===================================================================== */
+    .details-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 14px;
+    }
+
+    @media (min-width: 600px) {
+      .details-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media (min-width: 960px) {
+      .details-grid {
+        grid-template-columns: repeat(4, 1fr);
+      }
+    }
+
+    .detail-card {
+      padding: 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .detail-label {
+      font-size: 11.5px;
+      font-weight: 600;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--text-secondary);
+      margin-top: 4px;
+    }
+
+    .detail-val {
+      font-family: var(--font-serif);
+      font-weight: 700;
+      font-size: 21px;
+      line-height: 1.2;
+      color: var(--text);
+      overflow-wrap: anywhere;
+    }
+
+    .detail-sub {
+      font-size: 14px;
+      color: var(--text-secondary);
+      overflow-wrap: anywhere;
+    }
+
+    .countdown-card {
+      margin-top: 16px;
+      padding: 26px 18px;
+      text-align: center;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 16px;
+    }
+
+    .countdown-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 10px;
+      width: 100%;
+      max-width: 560px;
+    }
+
+    .cd-box {
+      padding: 14px 6px;
+      border-radius: 16px;
+      background-color: var(--surface-soft);
+      border: 1px solid var(--border);
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+      min-width: 0;
+    }
+
+    .cd-num {
+      font-family: var(--font-serif);
+      font-weight: 700;
+      font-size: clamp(24px, 6vw, 34px);
+      line-height: 1.1;
+      color: var(--accent-blue);
+    }
+
+    .cd-lbl {
+      font-size: 11.5px;
+      font-weight: 600;
+      color: var(--text-secondary);
+    }
+
+    .details-actions {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 10px;
+    }
+
+    /* =====================================================================
+       9. ДРЕСС-КОД (ПИЖАМНАЯ ВЕЧЕРИНКА) И КОМПАКТНАЯ ПАЛИТРА НАСТРОЕНИЯ
+    ===================================================================== */
+    .dress-card {
+      padding: 28px 20px;
+    }
+
+    @media (min-width: 640px) {
+      .dress-card {
+        padding: 36px;
+      }
+    }
+
+    .dress-main-title {
+      font-family: var(--font-serif);
+      font-weight: 700;
+      font-size: clamp(32px, 6vw, 48px);
+      line-height: 1.08;
+      letter-spacing: -0.02em;
+      color: var(--text);
+      margin-top: 8px;
+    }
+
+    .dress-main-sub {
+      font-size: 16.5px;
+      font-weight: 500;
+      color: var(--text-secondary);
+      margin-top: 10px;
+      line-height: 1.55;
+      max-width: 600px;
+    }
+
+    .dress-mood-block {
+      margin-top: 24px;
+      padding-top: 18px;
+      border-top: 1px solid var(--border);
+    }
+
+    .dress-mood-label {
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--text-secondary);
+    }
+
+    .swatches-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 10px;
+      margin-top: 12px;
+    }
+
+    @media (min-width: 640px) {
+      .swatches-grid {
+        grid-template-columns: repeat(5, 1fr);
+      }
+    }
+
+    .swatch-btn {
+      padding: 12px 8px;
+      border-radius: 16px;
+      background-color: var(--surface-soft);
+      border: 1px solid var(--border);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 7px;
+      text-align: center;
+      transition: transform 0.22s var(--ease-spring), border-color 0.22s, background-color 0.22s;
+    }
+
+    .swatch-btn:hover {
+      transform: translateY(-2px);
+      border-color: var(--accent-blue);
+    }
+
+    .swatch-btn.active {
+      border-color: var(--accent-blue);
+      background-color: var(--surface);
+      box-shadow: var(--shadow-card);
+    }
+
+    .swatch-orb {
+      width: 34px;
+      height: 34px;
+      border-radius: 50%;
+      border: 2px solid rgba(255, 255, 255, 0.9);
+      box-shadow: 0 4px 12px rgba(22, 32, 50, 0.14);
+    }
+
+    .swatch-name {
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--text);
+    }
+
+    .dress-tip {
+      margin-top: 16px;
+      padding: 12px 16px;
+      border-radius: 14px;
+      background-color: var(--squircle-lav-bg);
+      border: 1px solid var(--squircle-lav-border);
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      font-size: 13.5px;
+      color: var(--text);
+    }
+
+    /* =====================================================================
+       10. ПРОГРАММА ВЕЧЕРА (ЖЁСТКАЯ АНТИ-ОВЕРЛАП СЕТКА)
+    ===================================================================== */
+    .timeline-list {
+      display: flex;
+      flex-direction: column;
+      gap: 18px;
+    }
+
+    .timeline-row {
+      display: grid;
+      grid-template-columns: 20px minmax(0, 1fr);
+      gap: 14px;
+      align-items: stretch;
+    }
+
+    .tl-time-col {
+      display: none;
+      font-family: var(--font-sans);
+      font-weight: 700;
+      font-size: 17px;
+      color: var(--accent-blue);
+      white-space: nowrap;
+      padding-top: 22px;
+      text-align: right;
+    }
+
+    .tl-rail-col {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      padding-top: 24px;
+    }
+
+    .tl-dot {
+      width: 12px;
+      height: 12px;
+      border-radius: 50%;
+      flex-shrink: 0;
+      background: var(--grad-accent);
+      box-shadow: 0 0 0 4px var(--squircle-blue-bg);
+    }
+
+    .tl-line {
+      flex: 1;
+      width: 2px;
+      margin-top: 8px;
+      background: linear-gradient(180deg, var(--accent-blue), var(--accent-lav));
+      opacity: 0.32;
+      border-radius: 2px;
+      min-height: 20px;
+    }
+
+    .timeline-row:last-child .tl-line {
+      display: none;
+    }
+
+    .tl-card {
+      padding: 18px 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      min-width: 0;
+    }
+
+    .tl-card-head {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      min-width: 0;
+    }
+
+    .tl-time-pill {
+      display: inline-flex;
+      align-items: center;
+      align-self: flex-start;
+      padding: 4px 10px;
+      border-radius: 999px;
+      font-size: 12.5px;
+      font-weight: 700;
+      color: var(--accent-blue);
+      background-color: var(--squircle-blue-bg);
+      border: 1px solid var(--squircle-blue-border);
+      white-space: nowrap;
+    }
+
+    .tl-title {
+      font-size: 17.5px;
+      font-weight: 600;
+      line-height: 1.3;
+      color: var(--text);
+      overflow-wrap: break-word;
+      min-width: 0;
+    }
+
+    .tl-desc {
+      font-size: 15px;
+      line-height: 1.55;
+      color: var(--text-secondary);
+      overflow-wrap: break-word;
+    }
+
+    @media (min-width: 560px) {
+      .timeline-row {
+        grid-template-columns: 88px 44px minmax(0, 1fr);
+        gap: 16px;
+        align-items: start;
+      }
+      .tl-time-col {
+        display: block;
+      }
+      .tl-rail-col {
+        padding-top: 26px;
+        height: 100%;
+      }
+      .tl-time-pill {
+        display: none;
+      }
+      .tl-card {
+        padding: 20px 24px;
+      }
+    }
+
+    /* =====================================================================
+       11. СКРЕТЧ-КАРТА
+    ===================================================================== */
+    .scratch-wrap {
+      max-width: 680px;
+      margin: 0 auto;
+    }
+
+    .scratch-card {
+      padding: 26px 18px;
+      text-align: center;
+    }
+
+    @media (min-width: 640px) {
+      .scratch-card {
+        padding: 34px;
+      }
+    }
+
+    .scratch-frame {
+      position: relative;
+      width: 100%;
+      min-height: 150px;
+      margin-top: 20px;
+      border-radius: 18px;
+      overflow: hidden;
+      border: 1px solid var(--border-strong);
+      background: linear-gradient(135deg, var(--squircle-blue-bg), var(--squircle-lav-bg));
+    }
+
+    .scratch-secret {
+      padding: 28px 20px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 12px;
+      min-height: 150px;
+    }
+
+    .scratch-secret-text {
+      font-size: 16px;
+      font-weight: 600;
+      line-height: 1.5;
+      color: var(--text);
+      max-width: 480px;
+      overflow-wrap: break-word;
+    }
+
+    #scratch-canvas {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      display: block;
+      cursor: crosshair;
+      touch-action: none;
+      transition: opacity 0.5s var(--ease-out);
+    }
+
+    .scratch-footer {
+      margin-top: 14px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      font-size: 13.5px;
+      font-weight: 600;
+      color: var(--text-secondary);
+    }
+
+    /* =====================================================================
+       12. МИНИ-ИГРА «КВЕСТ ИМЕНИННИЦЫ»
+    ===================================================================== */
+    .quest-card {
+      padding: 26px 18px;
+    }
+
+    @media (min-width: 640px) {
+      .quest-card {
+        padding: 34px;
+      }
+    }
+
+    .quest-top {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 14px;
+    }
+
+    .quest-stars {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 7px 14px;
+      border-radius: 999px;
+      background-color: var(--squircle-lav-bg);
+      border: 1px solid var(--squircle-lav-border);
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--accent-lav);
+    }
+
+    .quest-tabs {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 8px;
+      margin: 20px 0 16px;
+    }
+
+    .quest-tab {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      min-height: 44px;
+      padding: 8px 8px;
+      border-radius: 14px;
+      background-color: var(--surface-soft);
+      border: 1px solid var(--border-strong);
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--text-secondary);
+      white-space: nowrap;
+      transition: all 0.25s var(--ease-out);
+    }
+
+    @media (max-width: 460px) {
+      .qt-num {
+        display: none;
+      }
+      .quest-tab {
+        font-size: 12px;
+      }
+    }
+
+    .quest-tab.active {
+      background: var(--grad-accent);
+      border-color: transparent;
+      color: #FFFFFF;
+    }
+
+    .quest-tab.done:not(.active) {
+      border-color: var(--accent-lav);
+      background-color: var(--squircle-lav-bg);
+      color: var(--accent-lav);
+    }
+
+    .quest-hud {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      margin-bottom: 12px;
+    }
+
+    .hud-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 6px 12px;
+      border-radius: 999px;
+      background-color: var(--surface-soft);
+      border: 1px solid var(--border);
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--text);
+    }
+
+    .hud-pill.accent {
+      background-color: var(--squircle-blue-bg);
+      border-color: var(--squircle-blue-border);
+      color: var(--accent-blue);
+    }
+
+    .quest-stage-wrap {
+      position: relative;
+      width: 100%;
+      height: 330px;
+      border-radius: 20px;
+      border: 1px solid var(--border-strong);
+      background-color: var(--surface-soft);
+      overflow: hidden;
+    }
+
+    @media (min-width: 640px) {
+      .quest-stage-wrap {
+        height: 380px;
+      }
+    }
+
+    #quest-canvas {
+      width: 100%;
+      height: 100%;
+      display: block;
+      touch-action: none;
+      cursor: pointer;
+    }
+
+    .quest-overlay {
+      position: absolute;
+      inset: 0;
+      z-index: 5;
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 18px;
+      background: rgba(246, 248, 252, 0.84);
+      backdrop-filter: blur(8px);
+      -webkit-backdrop-filter: blur(8px);
+      text-align: center;
+    }
+
+    html[data-theme="dark"] .quest-overlay {
+      background: rgba(15, 23, 42, 0.84);
+    }
+
+    .quest-overlay.visible {
+      display: flex;
+    }
+
+    .quest-overlay-box {
+      max-width: 360px;
+      width: 100%;
+      padding: 22px;
+      border-radius: 20px;
+      background-color: var(--surface);
+      border: 1px solid var(--border-strong);
+      box-shadow: var(--shadow-float);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .quest-overlay-title {
+      font-family: var(--font-serif);
+      font-weight: 700;
+      font-size: 24px;
+      color: var(--text);
+    }
+
+    .quest-controls {
+      margin-top: 14px;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 10px;
+    }
+
+    .quest-grid-2 {
+      width: 100%;
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 10px;
+    }
+
+    .quest-grid-4 {
+      width: 100%;
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 8px;
+    }
+
+    @media (min-width: 600px) {
+      .quest-grid-4 {
+        grid-template-columns: repeat(4, 1fr);
+      }
+    }
+
+    .q-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 7px;
+      min-height: 44px;
+      padding: 0 14px;
+      border-radius: 999px;
+      background-color: var(--surface-soft);
+      border: 1px solid var(--border-strong);
+      font-size: 13.5px;
+      font-weight: 600;
+      color: var(--text);
+      touch-action: manipulation;
+      transition: background-color 0.2s, border-color 0.2s, color 0.2s, transform 0.15s;
+    }
+
+    .q-btn:active,
+    .q-btn.active {
+      background: var(--grad-accent);
+      border-color: transparent;
+      color: #FFFFFF;
+    }
+
+    .q-btn.dance-lane-btn {
+      border-width: 2px;
+      font-weight: 700;
+      transition: transform 0.14s var(--ease-spring), box-shadow 0.2s, border-color 0.2s, background-color 0.2s;
+    }
+
+    .q-btn.dance-lane-btn.pulse-hit {
+      transform: scale(1.05);
+      box-shadow: 0 0 0 4px var(--lane-glow, rgba(76, 139, 224, 0.35)), 0 8px 20px -4px var(--lane-glow, rgba(76, 139, 224, 0.5));
+      border-color: var(--lane-color, #4C8BE0);
+      background-color: var(--lane-bg, #EEF4FF);
+      color: var(--text);
+    }
+
+    .quest-note {
+      margin-top: 10px;
+      text-align: center;
+      font-size: 13.5px;
+      color: var(--text-secondary);
+    }
+
+    /* =====================================================================
+       13. RSVP И VIP-БИЛЕТ
+    ===================================================================== */
+    .rsvp-notice {
+      margin-top: 16px;
+      padding: 14px 16px;
+      border-radius: 16px;
+      background: linear-gradient(135deg, var(--squircle-blue-bg), var(--squircle-lav-bg));
+      border: 1px solid var(--border-strong);
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+      font-size: 14px;
+      line-height: 1.5;
+      color: var(--text);
+    }
+
+    .rsvp-tg-status {
+      display: none;
+      margin-top: 12px;
+      padding: 10px 14px;
+      border-radius: 12px;
+      background-color: var(--squircle-blue-bg);
+      border: 1px solid var(--squircle-blue-border);
+      font-size: 13.5px;
+      font-weight: 600;
+      color: var(--accent-blue);
+      align-items: center;
+      gap: 8px;
+    }
+
+    .rsvp-tg-status.visible {
+      display: inline-flex;
+    }
+
+    .rsvp-wrap {
+      max-width: 720px;
+      margin: 0 auto;
+    }
+
+    .rsvp-card {
+      padding: 26px 20px;
+    }
+
+    @media (min-width: 640px) {
+      .rsvp-card {
+        padding: 36px;
+      }
+    }
+
+    .rsvp-form {
+      margin-top: 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 18px;
+    }
+
+    .field {
+      display: flex;
+      flex-direction: column;
+      gap: 7px;
+      min-width: 0;
+    }
+
+    .field-label {
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--text-secondary);
+      line-height: 1.3;
+    }
+
+    .input {
+      width: 100%;
+      min-height: 46px;
+      padding: 11px 16px;
+      border-radius: 14px;
+      background-color: var(--surface-soft);
+      border: 1px solid var(--border-strong);
+      font-size: 15px;
+      line-height: 1.4;
+      color: var(--text);
+      outline: none;
+      transition: border-color 0.2s, box-shadow 0.2s, background-color 0.2s;
+    }
+
+    .input::placeholder {
+      color: var(--text-secondary);
+      opacity: 0.7;
+    }
+
+    .input:focus {
+      border-color: var(--accent-blue);
+      background-color: var(--surface);
+      box-shadow: 0 0 0 3px var(--squircle-blue-bg);
+    }
+
+    .textarea {
+      min-height: 84px;
+      resize: vertical;
+      line-height: 1.5;
+    }
+
+    .status-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .ticket-share-row {
+      margin-top: 10px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .status-pill {
+      padding: 11px 18px;
+      border-radius: 999px;
+      border: 1px solid var(--border-strong);
+      background-color: var(--surface-soft);
+      font-size: 14px;
+      font-weight: 600;
+      color: var(--text-secondary);
+      transition: all 0.2s var(--ease-out);
+      white-space: normal;
+      text-align: center;
+      line-height: 1.25;
+    }
+
+    .status-pill:hover {
+      border-color: var(--accent-blue);
+      color: var(--text);
+    }
+
+    .status-pill.active {
+      background: var(--grad-accent);
+      border-color: transparent;
+      color: #FFFFFF;
+      box-shadow: 0 8px 20px -10px rgba(76, 139, 224, 0.55);
+    }
+
+    .ticket-wrap {
+      display: none;
+      margin-top: 24px;
+    }
+
+    .ticket-wrap.visible {
+      display: block;
+    }
+
+    .ticket {
+      position: relative;
+      display: grid;
+      grid-template-columns: 1fr;
+      border-radius: 22px;
+      background-color: var(--surface);
+      border: 1px solid var(--border-strong);
+      box-shadow: var(--shadow-float);
+      overflow: hidden;
+      --mx: 50%;
+      --my: 50%;
+    }
+
+    @media (min-width: 680px) {
+      .ticket {
+        grid-template-columns: 1fr 200px;
+      }
+    }
+
+    .ticket-holo {
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+      opacity: 0;
+      background: radial-gradient(300px circle at var(--mx) var(--my), rgba(168, 212, 255, 0.28), rgba(236, 232, 255, 0.18) 48%, transparent 74%);
+      transition: opacity 0.3s;
+    }
+
+    .ticket:hover .ticket-holo {
+      opacity: 1;
+    }
+
+    .ticket-main {
+      position: relative;
+      z-index: 2;
+      padding: 22px;
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+
+    .ticket-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 12px;
+      padding-bottom: 14px;
+      border-bottom: 1px dashed var(--border-strong);
+    }
+
+    .ticket-title {
+      font-family: var(--font-serif);
+      font-weight: 700;
+      font-size: 24px;
+      color: var(--text);
+    }
+
+    .ticket-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 12px 16px;
+    }
+
+    @media (min-width: 520px) {
+      .ticket-grid {
+        grid-template-columns: repeat(3, 1fr);
+      }
+    }
+
+    .t-item {
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+      min-width: 0;
+    }
+
+    .t-lbl {
+      font-size: 11px;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      color: var(--text-secondary);
+    }
+
+    .t-val {
+      font-size: 14px;
+      font-weight: 600;
+      color: var(--text);
+      overflow-wrap: anywhere;
+    }
+
+    .ticket-stub {
+      position: relative;
+      z-index: 2;
+      padding: 20px;
+      background-color: var(--surface-soft);
+      border-top: 1px dashed var(--border-strong);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    @media (min-width: 680px) {
+      .ticket-stub {
+        border-top: none;
+        border-left: 1px dashed var(--border-strong);
+      }
+      .ticket-stub::before,
+      .ticket-stub::after {
+        content: '';
+        position: absolute;
+        left: -11px;
+        width: 22px;
+        height: 22px;
+        border-radius: 50%;
+        background-color: var(--bg-base);
+        border: 1px solid var(--border-strong);
+      }
+      .ticket-stub::before { top: -12px; }
+      .ticket-stub::after { bottom: -12px; }
+    }
+
+    .ticket-actions {
+      margin-top: 16px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    /* =====================================================================
+       14. ФУТЕР, РЕДАКТОР И ТОСТ
+    ===================================================================== */
+    .footer {
+      position: relative;
+      z-index: 3;
+      padding: 28px 0 42px;
+      border-top: 1px solid var(--border);
+    }
+
+    .footer-inner {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      font-size: 13.5px;
+      color: var(--text-secondary);
+    }
+
+    .drawer-overlay {
+      position: fixed;
+      inset: 0;
+      z-index: 220;
+      background-color: var(--overlay-bg);
+      opacity: 0;
+      visibility: hidden;
+      pointer-events: none;
+      transition: opacity 0.35s, visibility 0.35s;
+    }
+
+    .drawer-overlay.open {
+      opacity: 1;
+      visibility: visible;
+      pointer-events: auto;
+    }
+
+    .drawer {
+      position: fixed;
+      top: 0;
+      right: 0;
+      bottom: 0;
+      z-index: 230;
+      width: min(440px, 100%);
+      background-color: var(--surface);
+      border-left: 1px solid var(--border-strong);
+      box-shadow: var(--shadow-float);
+      display: flex;
+      flex-direction: column;
+      transform: translateX(100%);
+      transition: transform 0.4s var(--ease-out);
+    }
+
+    .drawer.open {
+      transform: translateX(0);
+    }
+
+    .drawer-head {
+      padding: 18px 20px;
+      border-bottom: 1px solid var(--border);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .drawer-title {
+      font-family: var(--font-serif);
+      font-weight: 700;
+      font-size: 22px;
+    }
+
+    .drawer-body {
+      flex: 1;
+      overflow-y: auto;
+      padding: 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .drawer-row-2 {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+    }
+
+    .ed-sch-item {
+      padding: 12px;
+      border-radius: 14px;
+      background-color: var(--surface-soft);
+      border: 1px solid var(--border);
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .ed-sch-top {
+      display: grid;
+      grid-template-columns: 82px minmax(0, 1fr) 32px;
+      gap: 6px;
+      align-items: center;
+    }
+
+    .drawer-foot {
+      padding: 16px 20px;
+      border-top: 1px solid var(--border);
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .drawer-foot-row {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px;
+    }
+
+    .toast {
+      position: fixed;
+      left: 50%;
+      bottom: 22px;
+      transform: translateX(-50%) translateY(14px);
+      z-index: 400;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 10px 18px;
+      border-radius: 999px;
+      background-color: var(--surface);
+      border: 1px solid var(--border-strong);
+      box-shadow: var(--shadow-float);
+      font-size: 13.5px;
+      font-weight: 600;
+      color: var(--text);
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.25s, transform 0.25s;
+      max-width: calc(100vw - 24px);
+    }
+
+    .toast.show {
+      opacity: 1;
+      transform: translateX(-50%) translateY(0);
+    }
+
+    @media print {
+      body * { visibility: hidden !important; }
+      #printable-ticket,
+      #printable-ticket * { visibility: visible !important; }
+      #printable-ticket {
+        position: fixed;
+        top: 20px;
+        left: 20px;
+        width: calc(100% - 40px);
+        background: #FFFFFF !important;
+        color: #162032 !important;
+        border: 1px solid #162032 !important;
+        box-shadow: none !important;
+      }
+      .ticket-holo { display: none !important; }
+    }
+  </style>
+</head>
+<body class="lock-scroll">
+
+  <!-- Конфетти -->
+  <canvas id="confetti-canvas" aria-hidden="true"></canvas>
+
+  <!-- Лопающиеся воздушные шары (на широких экранах) -->
+  <div class="balloon-field" aria-label="Воздушные шарики">
+    <div class="balloon b-1" role="button" tabindex="0" aria-label="Лопнуть голубой шарик"></div>
+    <div class="balloon b-2" role="button" tabindex="0" aria-label="Лопнуть лавандовый шарик"></div>
+    <div class="balloon b-3" role="button" tabindex="0" aria-label="Лопнуть жемчужный шарик"></div>
+    <div class="balloon b-4" role="button" tabindex="0" aria-label="Лопнуть серебряный шарик"></div>
+  </div>
+
+  <!-- 1. ЭКРАН ОТКРЫТИЯ -->
+  <div class="cover" id="cover" role="dialog" aria-label="Открыть приглашение">
+    <img src="gif/Gemini_Generated_Gif_69687b4d6328b044.gif" alt="" class="cover-bg-gif" id="cover-bg-gif" onerror="this.style.display='none'" />
+    <div class="cover-bg-overlay" aria-hidden="true"></div>
+    <div class="cover-ribbon-h" aria-hidden="true"></div>
+    <div class="cover-ribbon-v" aria-hidden="true"></div>
+    <div class="cover-card">
+      <span class="eyebrow eyebrow-badge">Частное приглашение</span>
+      <div class="cover-seal" aria-hidden="true">
+        <span class="cover-seal-num tabular" id="cover-age">11</span>
+      </div>
+      <div>
+        <h1 class="cover-title" id="cover-title">Happy Birthday</h1>
+        <p class="cover-for" style="margin-top:8px;">Для: <strong id="cover-guest">дорогого гостя</strong></p>
+      </div>
+      <p style="font-size:14.5px;color:var(--text-secondary);max-width:310px;">
+        Приглашаем на день рождения <strong id="cover-celebrant-gen">Элины</strong> — с музыкой, играми и сюрпризами.
+      </p>
+      <button type="button" class="btn btn-open-glow" id="open-cover-btn">
+        <span data-icon="sparkles"></span>
+        <span>Открыть приглашение</span>
+      </button>
+    </div>
+  </div>
+
+  <!-- 2. ПЛАВАЮЩАЯ ВЕРХНЯЯ ПАНЕЛЬ -->
+  <header class="topbar" aria-label="Навигация">
+    <div class="topbar-pill">
+      <nav class="tb-nav" aria-label="Разделы">
+        <a href="#details" class="tb-btn">Детали</a>
+        <a href="#schedule" class="tb-btn">Программа</a>
+        <a href="#quest" class="tb-btn">Игра</a>
+        <a href="#rsvp" class="tb-btn">RSVP</a>
+        <span class="tb-divider" aria-hidden="true"></span>
+      </nav>
+      <button type="button" class="tb-btn" id="sound-toggle" aria-label="Переключить звук">
+        <span id="sound-icon-slot"></span>
+        <span class="tb-label-hide" id="sound-label">Звук</span>
+      </button>
+      <span class="tb-divider" aria-hidden="true"></span>
+      <button type="button" class="tb-btn" id="theme-toggle" aria-label="Переключить тему">
+        <span id="theme-icon-slot"></span>
+        <span class="tb-label-hide" id="theme-label">Ночь</span>
+      </button>
+      <span class="tb-divider" aria-hidden="true"></span>
+      <button type="button" class="tb-btn" id="editor-open" aria-label="Настроить приглашение">
+        <span data-icon="edit"></span>
+        <span>Настроить</span>
+      </button>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- 3. HERO-СЕКЦИЯ -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <span class="eyebrow eyebrow-badge" id="hero-eyebrow">День рождения 23.12 · Празднуем 26.12</span>
+          <h2 class="hero-title" id="hero-title">Happy Birthday</h2>
+          <div class="hero-age-row">
+            <span class="hero-age tabular" id="hero-age">11</span>
+            <span class="hero-age-unit">лет</span>
+          </div>
+          <p class="hero-sub" id="hero-greeting">
+            Приглашение для <strong>дорогого гостя</strong> на день рождения <strong>Элины</strong>. Будет уютно, весело и очень красиво!
+          </p>
+          <div class="hero-actions">
+            <a href="#rsvp" class="btn btn-primary">
+              <span data-icon="ticket"></span>
+              <span>Подтвердить участие</span>
+            </a>
+            <a href="#details" class="btn btn-secondary">К деталям</a>
+          </div>
+        </div>
+
+        <div class="hero-stage">
+          <!-- Интерактивный 3D-диско-шар -->
+          <div class="card sphere-card">
+            <div class="sphere-glow" id="sphere-glow" aria-hidden="true"></div>
+            <div class="sphere-wrap">
+              <canvas id="disco-sphere" width="270" height="270" aria-label="Интерактивный 3D диско-шар"></canvas>
+            </div>
+            <div class="sphere-hint">
+              <span data-icon="sparkles" style="color:var(--accent-blue);"></span>
+              <span>Покрути шар мышкой или пальцем</span>
+            </div>
+          </div>
+
+          <!-- Хромированная собачка из шарика -->
+          <div class="card dog-card" id="dog-card" role="button" tabindex="0" aria-label="Погладить хромированную собачку">
+            <div class="dog-stage" id="dog-stage">
+              <svg class="dog-svg" width="126" height="102" viewBox="0 0 210 170" aria-hidden="true">
+                <defs>
+                  <radialGradient id="ch1" cx="34%" cy="26%" r="72%">
+                    <stop offset="0%" stop-color="#FFFFFF" />
+                    <stop offset="35%" stop-color="#DCEEFF" />
+                    <stop offset="70%" stop-color="#BCCCE3" />
+                    <stop offset="100%" stop-color="#7F96BA" />
+                  </radialGradient>
+                  <radialGradient id="ch2" cx="32%" cy="24%" r="74%">
+                    <stop offset="0%" stop-color="#FFFFFF" />
+                    <stop offset="38%" stop-color="#EAE4FF" />
+                    <stop offset="72%" stop-color="#B9C4DF" />
+                    <stop offset="100%" stop-color="#7E89BA" />
+                  </radialGradient>
+                </defs>
+                <ellipse cx="108" cy="154" rx="58" ry="10" fill="rgba(76, 139, 224, 0.16)" />
+                <ellipse cx="72" cy="134" rx="11" ry="19" transform="rotate(-14 72 134)" fill="url(#ch2)" stroke="#92A3C2" stroke-width="1" />
+                <g class="dog-tail">
+                  <ellipse cx="50" cy="105" rx="8" ry="19" transform="rotate(-38 50 105)" fill="url(#ch1)" stroke="#92A3C2" stroke-width="1" />
+                  <circle cx="36" cy="88" r="9" fill="url(#ch2)" stroke="#92A3C2" stroke-width="1" />
+                  <circle cx="33" cy="85" r="3" fill="#FFFFFF" />
+                </g>
+                <ellipse cx="86" cy="134" rx="12" ry="21" transform="rotate(8 86 134)" fill="url(#ch1)" stroke="#92A3C2" stroke-width="1" />
+                <ellipse cx="105" cy="112" rx="31" ry="18" fill="url(#ch1)" stroke="#92A3C2" stroke-width="1" />
+                <ellipse cx="102" cy="104" rx="18" ry="5" fill="rgba(255,255,255,0.85)" />
+                <ellipse cx="132" cy="132" rx="10.5" ry="21" transform="rotate(10 132 132)" fill="url(#ch2)" stroke="#92A3C2" stroke-width="1" />
+                <ellipse cx="124" cy="134" rx="12" ry="22" transform="rotate(-8 124 134)" fill="url(#ch1)" stroke="#92A3C2" stroke-width="1" />
+                <ellipse cx="129" cy="91" rx="13" ry="20" transform="rotate(-10 129 91)" fill="url(#ch1)" stroke="#92A3C2" stroke-width="1" />
+                <ellipse cx="131" cy="40" rx="9.5" ry="22" transform="rotate(-20 131 40)" fill="url(#ch2)" stroke="#92A3C2" stroke-width="1" />
+                <ellipse cx="155" cy="69" rx="24" ry="15" transform="rotate(10 155 69)" fill="url(#ch1)" stroke="#92A3C2" stroke-width="1" />
+                <ellipse cx="155" cy="61" rx="13" ry="4" transform="rotate(10 155 61)" fill="rgba(255,255,255,0.88)" />
+                <circle cx="177" cy="72" r="5" fill="#4C6B94" />
+                <circle cx="175.5" cy="70.5" r="1.6" fill="#FFFFFF" />
+                <ellipse cx="147" cy="39" rx="10.5" ry="24" transform="rotate(14 147 39)" fill="url(#ch1)" stroke="#92A3C2" stroke-width="1" />
+                <ellipse cx="144.5" cy="33" rx="3.4" ry="10" transform="rotate(14 144.5 33)" fill="rgba(255,255,255,0.9)" />
+              </svg>
+            </div>
+            <div class="dog-info">
+              <div class="dog-title">Хромированный пёсик</div>
+              <div class="dog-msg" id="dog-msg">Погладь меня!</div>
+              <span class="dog-counter tabular">
+                <span data-icon="paw"></span>
+                <span>Поглаживаний: <strong id="dog-count">0</strong></span>
+              </span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. ДЕТАЛИ ПРАЗДНИКА И ТАЙМЕР -->
+    <section class="section" id="details">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">Детали встречи</span>
+          <h2 class="section-title">Когда и где встречаемся</h2>
+        </div>
+
+        <div class="details-grid">
+          <article class="card detail-card">
+            <div class="squircle"><span data-icon="calendar"></span></div>
+            <span class="detail-label">Дата</span>
+            <h3 class="detail-val" id="det-date">26 декабря 2026</h3>
+            <p class="detail-sub" id="det-weekday">суббота · ДР 23.12</p>
+          </article>
+          <article class="card detail-card">
+            <div class="squircle lav"><span data-icon="clock"></span></div>
+            <span class="detail-label">Время</span>
+            <h3 class="detail-val tabular" id="det-time">15:00 – 19:00</h3>
+            <p class="detail-sub">Сбор гостей в 15:00 · продолжаем до 19:00.</p>
+          </article>
+          <article class="card detail-card">
+            <div class="squircle"><span data-icon="pin"></span></div>
+            <span class="detail-label">Место</span>
+            <h3 class="detail-val" id="det-place">Дома</h3>
+            <p class="detail-sub" id="det-addr">Пермь, ул. Целинная, 59 к3, 2 подъезд, 5 этаж, кв. 136</p>
+          </article>
+          <article class="card detail-card">
+            <div class="squircle lav"><span data-icon="sparkles"></span></div>
+            <span class="detail-label">Именинница</span>
+            <h3 class="detail-val" id="det-celebrant">Элина</h3>
+            <p class="detail-sub" id="det-guest-line">Ждём: дорогого гостя</p>
+          </article>
+        </div>
+
+        <div class="card countdown-card">
+          <span class="eyebrow">До начала праздника</span>
+          <div class="countdown-grid" id="countdown-grid">
+            <div class="cd-box"><span class="cd-num tabular" id="cd-days">00</span><span class="cd-lbl">Дней</span></div>
+            <div class="cd-box"><span class="cd-num tabular" id="cd-hours">00</span><span class="cd-lbl">Часов</span></div>
+            <div class="cd-box"><span class="cd-num tabular" id="cd-mins">00</span><span class="cd-lbl">Минут</span></div>
+            <div class="cd-box"><span class="cd-num tabular" id="cd-secs">00</span><span class="cd-lbl">Секунд</span></div>
+          </div>
+          <div id="cd-started" style="display:none;font-weight:600;color:var(--accent-lav);">Праздник уже начался!</div>
+          <div class="details-actions">
+            <button type="button" class="btn btn-primary" id="btn-ics">
+              <span data-icon="download"></span>
+              <span>Добавить в календарь (.ics)</span>
+            </button>
+            <button type="button" class="btn btn-secondary" id="btn-copy-addr">
+              <span data-icon="copy"></span>
+              <span>Скопировать адрес</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. ДРЕСС-КОД -->
+    <section class="section" id="dresscode">
+      <div class="container">
+        <div class="card dress-card">
+          <span class="eyebrow eyebrow-badge">Дресс-код</span>
+          <h2 class="dress-main-title">Пижамная вечеринка</h2>
+          <p class="dress-main-sub">Приходите в любимых уютных пижамах, домашних костюмах или мягких толстовках — будет тепло, комфортно и очень стильно.</p>
+          <div class="dress-mood-block">
+            <span class="dress-mood-label">Палитра настроения</span>
+            <div class="swatches-grid" id="swatches-grid"></div>
+            <div class="dress-tip">
+              <span data-icon="sparkles" style="color:var(--accent-lav);margin-top:2px;"></span>
+              <p id="dress-tip-text">Выбирайте удобную пижаму в чёрном, сером, бежевом, голубом или розовом оттенке.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. ПРОГРАММА ВЕЧЕРА -->
+    <section class="section" id="schedule">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">Программа</span>
+          <h2 class="section-title">Как пройдёт вечер</h2>
+          <p class="section-lead">Всё продумано так, чтобы было весело, уютно и без суеты.</p>
+        </div>
+        <div class="timeline-list" id="timeline-list"></div>
+      </div>
+    </section>
+
+    <!-- 7. СКРЕТЧ-КАРТА -->
+    <section class="section" id="scratch">
+      <div class="container scratch-wrap">
+        <div class="card scratch-card">
+          <span class="eyebrow eyebrow-badge">Пожелание для тебя</span>
+          <h2 class="section-title">Сотри серебряный слой</h2>
+          <p class="section-lead" style="margin-left:auto;margin-right:auto;">Проведи пальцем или мышкой по карточке, чтобы открыть доброе пожелание.</p>
+          <div class="scratch-frame">
+            <div class="scratch-secret">
+              <div class="squircle lav"><span data-icon="sparkles"></span></div>
+              <p class="scratch-secret-text" id="secret-text">Пусть каждый твой день начинается с улыбки и хорошего настроения!</p>
+            </div>
+            <canvas id="scratch-canvas" width="600" height="160" aria-label="Скретч-карта"></canvas>
+          </div>
+          <div class="scratch-footer">
+            <span id="scratch-progress" class="tabular">Стёрто: 0%</span>
+            <div style="display:flex;gap:8px;flex-wrap:wrap;">
+              <button type="button" class="btn btn-secondary" id="scratch-reveal" style="min-height:38px;padding:0 16px;font-size:13px;">Открыть сразу</button>
+              <button type="button" class="btn btn-secondary" id="scratch-reset" style="min-height:38px;padding:0 16px;font-size:13px;">Новое пожелание</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. МИНИ-ИГРА «КВЕСТ ИМЕНИННИЦЫ» -->
+    <section class="section" id="quest">
+      <div class="container">
+        <div class="card quest-card">
+          <div class="quest-top">
+            <div>
+              <span class="eyebrow">Мини-игра</span>
+              <h2 class="section-title">Квест именинницы</h2>
+              <p class="section-lead" id="quest-subtitle">Помоги имениннице собрать подарки, задуть 11 свечей и зажечь на танцполе.</p>
+            </div>
+            <span class="quest-stars tabular" id="quest-stars">
+              <span data-icon="star"></span>
+              <span id="quest-stars-text">0 / 3</span>
+            </span>
+          </div>
+
+          <div class="quest-tabs" role="tablist" aria-label="Этапы квеста">
+            <button type="button" class="quest-tab active" data-stage="1" role="tab">
+              <span data-icon="gift"></span><span class="qt-num">01 ·</span><span>Подарки</span>
+            </button>
+            <button type="button" class="quest-tab" data-stage="2" role="tab">
+              <span data-icon="cake"></span><span class="qt-num">02 ·</span><span>Свечи</span>
+            </button>
+            <button type="button" class="quest-tab" data-stage="3" role="tab">
+              <span data-icon="music"></span><span class="qt-num">03 ·</span><span>Танцы</span>
+            </button>
+          </div>
+
+          <div class="quest-hud">
+            <div style="display:flex;gap:8px;flex-wrap:wrap;" id="quest-hud-left"></div>
+            <div style="display:flex;gap:8px;flex-wrap:wrap;" id="quest-hud-right"></div>
+          </div>
+
+          <div class="quest-stage-wrap" id="quest-stage-wrap">
+            <canvas id="quest-canvas" width="680" height="360" aria-label="Игровое поле"></canvas>
+            <div class="quest-overlay" id="quest-overlay"></div>
+          </div>
+
+          <div class="quest-controls" id="quest-controls"></div>
+          <p class="quest-note" id="quest-note"></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 9. RSVP И VIP-БИЛЕТ -->
+    <section class="section" id="rsvp">
+      <div class="container rsvp-wrap">
+        <div class="card rsvp-card">
+          <span class="eyebrow">RSVP</span>
+          <h2 class="section-title">Подтвердите участие</h2>
+          <p class="section-lead">Заполните пару строк — и мы выпустим для вас персональный VIP-пропуск.</p>
+
+          <div class="rsvp-notice">
+            <div class="squircle" style="width:36px;height:36px;"><span data-icon="ticket"></span></div>
+            <div>
+              <strong>Важно заполнить данные!</strong> Укажите имя гостя и нажмите «Получить VIP-билет» — ответ автоматически придёт организаторам в Telegram, и вы сразу сможете <strong>скачать билет картинкой</strong>.
+            </div>
+          </div>
+
+          <form class="rsvp-form" id="rsvp-form">
+            <div class="field">
+              <label for="rsvp-name" class="field-label">Имя гостя</label>
+              <input type="text" id="rsvp-name" class="input" placeholder="Например, София" required />
+            </div>
+            <div class="field">
+              <span class="field-label">Планируете прийти?</span>
+              <div class="status-pills">
+                <button type="button" class="status-pill active" data-status="С удовольствием приду">С удовольствием приду</button>
+                <button type="button" class="status-pill" data-status="К сожалению, не смогу">К сожалению, не смогу</button>
+              </div>
+            </div>
+            <div class="field">
+              <label for="rsvp-track" class="field-label">Любимый трек или пожелание</label>
+              <input type="text" id="rsvp-track" class="input" placeholder="Песня для танцпола или тёплые слова" />
+            </div>
+            <div>
+              <button type="submit" class="btn btn-primary" id="rsvp-submit-btn">
+                <span data-icon="ticket"></span>
+                <span>Получить VIP-билет</span>
+              </button>
+            </div>
+          </form>
+
+          <div class="rsvp-tg-status" id="rsvp-tg-status" role="status" aria-live="polite">
+            <span data-icon="check"></span>
+            <span id="rsvp-tg-status-text">Уведомление отправлено организаторам!</span>
+          </div>
+
+          <div class="ticket-wrap" id="ticket-wrap">
+            <div class="ticket" id="printable-ticket">
+              <div class="ticket-holo" aria-hidden="true"></div>
+              <div class="ticket-main">
+                <div class="ticket-head">
+                  <div>
+                    <span class="eyebrow tabular" id="t-badge">Пропуск · 11 лет</span>
+                    <div class="ticket-title" id="t-event">День рождения Элины</div>
+                  </div>
+                  <div class="squircle lav"><span data-icon="ticket"></span></div>
+                </div>
+                <div class="ticket-grid">
+                  <div class="t-item"><span class="t-lbl">Гость</span><span class="t-val" id="t-guest">—</span></div>
+                  <div class="t-item"><span class="t-lbl">Статус</span><span class="t-val" id="t-status">—</span></div>
+                  <div class="t-item"><span class="t-lbl">Код билета</span><span class="t-val tabular" id="t-code-inline">—</span></div>
+                  <div class="t-item"><span class="t-lbl">Дата и время</span><span class="t-val tabular" id="t-datetime">—</span></div>
+                  <div class="t-item"><span class="t-lbl">Место</span><span class="t-val" id="t-place">—</span></div>
+                  <div class="t-item"><span class="t-lbl">Пожелание</span><span class="t-val" id="t-track">—</span></div>
+                </div>
+              </div>
+              <div class="ticket-stub">
+                <span class="eyebrow">Контроль</span>
+                <svg id="t-barcode" width="156" height="44" viewBox="0 0 156 44" aria-label="Штрихкод"></svg>
+                <span class="detail-label tabular" id="t-code" style="color:var(--text);">VIP-11-0000</span>
+              </div>
+            </div>
+            <div class="ticket-actions">
+              <button type="button" class="btn btn-primary" id="btn-download-ticket">
+                <span data-icon="download"></span>
+                <span>Скачать билет (PNG)</span>
+              </button>
+              <button type="button" class="btn btn-secondary" id="btn-print-ticket">
+                <span data-icon="printer"></span>
+                <span>Распечатать</span>
+              </button>
+              <button type="button" class="btn btn-secondary" id="btn-edit-rsvp">Изменить ответ</button>
+            </div>
+            <div class="ticket-share-row">
+              <button type="button" class="btn btn-secondary" id="btn-confirm-tg" style="min-height:40px;font-size:13.5px;">
+                <span data-icon="share"></span>
+                <span>Подтвердить в Telegram</span>
+              </button>
+              <button type="button" class="btn btn-secondary" id="btn-confirm-mail" style="min-height:40px;font-size:13.5px;">
+                <span data-icon="copy"></span>
+                <span>Отправить на почту</span>
+              </button>
+              <button type="button" class="btn btn-secondary" id="btn-confirm-copy" style="min-height:40px;font-size:13.5px;">
+                <span data-icon="copy"></span>
+                <span>Скопировать ответ</span>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span id="footer-brand">День рождения Элины · 11 лет</span>
+      <span id="balloon-stat" class="tabular">Лопнуло шаров: 0</span>
+      <a href="#top" style="font-weight:600;color:var(--accent-blue);">Наверх</a>
+    </div>
+  </footer>
+
+  <!-- 10. ВЫДВИЖНОЙ РЕДАКТОР «НАСТРОИТЬ» -->
+  <div class="drawer-overlay" id="drawer-overlay"></div>
+  <aside class="drawer" id="drawer" aria-label="Настроить приглашение">
+    <div class="drawer-head">
+      <h2 class="drawer-title">Настроить</h2>
+      <button type="button" class="tb-btn" id="editor-close" aria-label="Закрыть"><span data-icon="close"></span></button>
+    </div>
+    <div class="drawer-body">
+      <div class="drawer-row-2">
+        <div class="field"><label for="ed-celebrant" class="field-label">Имя именинницы</label><input type="text" id="ed-celebrant" class="input" /></div>
+        <div class="field"><label for="ed-celebrant-gen" class="field-label">В род. падеже (для ДР…)</label><input type="text" id="ed-celebrant-gen" class="input" placeholder="Элины" /></div>
+      </div>
+      <div class="drawer-row-2">
+        <div class="field"><label for="ed-age" class="field-label">Возраст</label><input type="text" id="ed-age" class="input tabular" maxlength="3" /></div>
+        <div class="field"><label for="ed-guest" class="field-label">Для кого (гость)</label><input type="text" id="ed-guest" class="input" /></div>
+      </div>
+      <div class="field"><label for="ed-start" class="field-label">Дата и время</label><input type="datetime-local" id="ed-start" class="input tabular" /></div>
+      <div class="drawer-row-2">
+        <div class="field"><label for="ed-place" class="field-label">Название места</label><input type="text" id="ed-place" class="input" /></div>
+        <div class="field"><label for="ed-addr" class="field-label">Адрес</label><input type="text" id="ed-addr" class="input" /></div>
+      </div>
+      <div class="field">
+        <label for="ed-cover-gif" class="field-label">URL или имя файла гифки для обложки</label>
+        <input type="text" id="ed-cover-gif" class="input" placeholder="gif/Gemini_Generated_Gif_69687b4d6328b044.gif" />
+        <label class="btn btn-secondary" style="min-height:38px;font-size:13px;margin-top:4px;cursor:pointer;width:fit-content;">
+          <span>Выбрать GIF / фото с телефона</span>
+          <input type="file" id="ed-cover-file" accept="image/*" style="display:none;" />
+        </label>
+      </div>
+      <div class="drawer-row-2">
+        <div class="field"><label for="ed-org-tg" class="field-label">Telegram родителя (без @)</label><input type="text" id="ed-org-tg" class="input" placeholder="ElinaHappyBirthdayBot" /></div>
+        <div class="field"><label for="ed-org-email" class="field-label">Email для RSVP</label><input type="email" id="ed-org-email" class="input" placeholder="parent@mail.ru" /></div>
+      </div>
+      <div class="field"><label for="ed-greeting" class="field-label">Текст приветствия</label><textarea id="ed-greeting" class="input textarea"></textarea></div>
+      <div class="field"><label for="ed-secret" class="field-label">Сюрприз на скретч-карте</label><textarea id="ed-secret" class="input textarea"></textarea></div>
+      <div class="field">
+        <span class="field-label">Программа вечера</span>
+        <div id="ed-schedule" style="display:flex;flex-direction:column;gap:8px;"></div>
+        <button type="button" class="btn btn-secondary" id="ed-add-sch" style="min-height:38px;font-size:13px;width:fit-content;">Добавить пункт</button>
+      </div>
+    </div>
+    <div class="drawer-foot">
+      <button type="button" class="btn btn-primary" id="ed-copy-link" style="min-height:42px;font-size:13.5px;">Скопировать ссылку с настройками</button>
+      <div class="drawer-foot-row">
+        <button type="button" class="btn btn-secondary" id="ed-reset" style="min-height:42px;font-size:13.5px;">Сбросить</button>
+        <button type="button" class="btn btn-secondary" id="ed-done" style="min-height:42px;font-size:13.5px;">Готово</button>
+      </div>
+    </div>
+  </aside>
+
+  <div class="toast" id="toast" role="status" aria-live="polite">
+    <span id="toast-icon"></span>
+    <span id="toast-text"></span>
+  </div>
+
+  <script>
+    (() => {
+      'use strict';
+
+      /* ===================================================================
+         0. НАСТРОЙКИ TELEGRAM-БОТА ДЛЯ АВТО-УВЕДОМЛЕНИЙ
+      =================================================================== */
+      const TG_BOT_TOKEN = '9155260600:AAFXeZbtC4_WS3T_7_7e_-M7cYgXgSZM7z4';
+      const TG_CHAT_ID = '1920610228';
+
+      /* ===================================================================
+         1. ИКОНКИ PHOSPHOR DUOTONE (ЯВНЫЕ width/height/viewBox)
+      =================================================================== */
+      const ICONS = {
+        calendar: '<svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="17" rx="3" fill="currentColor" fill-opacity="0.2"/><path d="M3 9h18M8 2.5v3M16 2.5v3"/></svg>',
+        clock: '<svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9" fill="currentColor" fill-opacity="0.2"/><path d="M12 7v5l3 2"/></svg>',
+        pin: '<svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s7-5.6 7-11a7 7 0 1 0-14 0c0 5.4 7 11 7 11Z" fill="currentColor" fill-opacity="0.2"/><circle cx="12" cy="10" r="2.6"/></svg>',
+        sparkles: '<svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l1.9 5.1L19 10l-5.1 1.9L12 17l-1.9-5.1L5 10l5.1-1.9L12 3Z" fill="currentColor" fill-opacity="0.22"/><path d="M19 16l.8 2.2L22 19l-2.2.8L19 22l-.8-2.2L16 19l2.2-.8L19 16Z"/></svg>',
+        music: '<svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M9 17.5V6l10-2v11.5"/><circle cx="6.5" cy="17.5" r="2.5" fill="currentColor" fill-opacity="0.22"/><circle cx="16.5" cy="15.5" r="2.5" fill="currentColor" fill-opacity="0.22"/></svg>',
+        gift: '<svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="8" width="18" height="4" rx="1" fill="currentColor" fill-opacity="0.2"/><path d="M5 12h14v7a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2v-7ZM12 8v13"/><path d="M12 8c-1.8 0-3.5-1.2-3.5-2.6S9.7 3 10.9 3C11.9 3 12 8 12 8Zm0 0c1.8 0 3.5-1.2 3.5-2.6S14.3 3 13.1 3C12.1 3 12 8 12 8Z"/></svg>',
+        camera: '<svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8.5A2.5 2.5 0 0 1 6.5 6h2l1.4-2h4.2l1.4 2h2A2.5 2.5 0 0 1 20 8.5v9A2.5 2.5 0 0 1 17.5 20h-11A2.5 2.5 0 0 1 4 17.5v-9Z" fill="currentColor" fill-opacity="0.2"/><circle cx="12" cy="13" r="3.5"/></svg>',
+        cake: '<svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 14a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v5a1.5 1.5 0 0 1-1.5 1.5h-13A1.5 1.5 0 0 1 4 19v-5Z" fill="currentColor" fill-opacity="0.2"/><path d="M4 15.5c1.5 1.2 3 1.2 4 0s2.5-1.2 4 0 2.5 1.2 4 0 2.5-1.2 4 0M12 12V8.5"/><path d="M12 4.5c1.1 1.2 1.4 2 1 2.8a1.2 1.2 0 0 1-2 0c-.4-.8-.1-1.6 1-2.8Z" fill="currentColor" fill-opacity="0.3"/></svg>',
+        ticket: '<svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v2a2 2 0 1 0 0 4v2a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2v-2a2 2 0 1 0 0-4V8Z" fill="currentColor" fill-opacity="0.2"/><path d="M14 7.5v9" stroke-dasharray="2 2"/></svg>',
+        share: '<svg class="icon-sm" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="18" cy="5.5" r="2.5" fill="currentColor" fill-opacity="0.2"/><circle cx="6" cy="12" r="2.5" fill="currentColor" fill-opacity="0.2"/><circle cx="18" cy="18.5" r="2.5" fill="currentColor" fill-opacity="0.2"/><path d="M8.3 10.8l7.4-4M8.3 13.2l7.4 4"/></svg>',
+        edit: '<svg class="icon-sm" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20h4l10.5-10.5a2.1 2.1 0 0 0-3-3L5 17v3Z" fill="currentColor" fill-opacity="0.2"/></svg>',
+        sun: '<svg class="icon-sm" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><circle cx="12" cy="12" r="4" fill="currentColor" fill-opacity="0.22"/><path d="M12 2.5v2M12 19.5v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2.5 12h2M19.5 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>',
+        moon: '<svg class="icon-sm" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M19.5 14.5A8 8 0 0 1 9.5 4.5a7.5 7.5 0 1 0 10 10Z" fill="currentColor" fill-opacity="0.22"/></svg>',
+        soundOn: '<svg class="icon-sm" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M11 5L6 9H3v6h3l5 4V5Z" fill="currentColor" fill-opacity="0.2"/><path d="M15.5 8.5a5 5 0 0 1 0 7M18.5 5.5a9 9 0 0 1 0 13"/></svg>',
+        soundOff: '<svg class="icon-sm" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M11 5L6 9H3v6h3l5 4V5Z" fill="currentColor" fill-opacity="0.16"/><path d="M21 9l-6 6M15 9l6 6"/></svg>',
+        copy: '<svg class="icon-sm" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="11" height="11" rx="2" fill="currentColor" fill-opacity="0.2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>',
+        check: '<svg class="icon-sm" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>',
+        download: '<svg class="icon-sm" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v11m0 0l-4-4m4 4l4-4"/><path d="M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2"/></svg>',
+        printer: '<svg class="icon-sm" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M7 9V4h10v5M6 17H4.5A1.5 1.5 0 0 1 3 15.5v-5A1.5 1.5 0 0 1 4.5 9h15a1.5 1.5 0 0 1 1.5 1.5v5a1.5 1.5 0 0 1-1.5 1.5H18"/><rect x="7" y="14" width="10" height="6" rx="1" fill="currentColor" fill-opacity="0.2"/></svg>',
+        close: '<svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M18 6L6 18M6 6l12 12"/></svg>',
+        paw: '<svg class="icon-sm" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="7.5" cy="9" r="1.6" fill="currentColor" fill-opacity="0.24"/><circle cx="11" cy="6.5" r="1.6" fill="currentColor" fill-opacity="0.24"/><circle cx="15" cy="7.5" r="1.6" fill="currentColor" fill-opacity="0.24"/><circle cx="17.5" cy="11" r="1.5" fill="currentColor" fill-opacity="0.24"/><path d="M12 12c-2.6 0-5 2.4-5 4.8 0 1.8 1.5 2.7 3 2.7 1 0 1.5-.4 2-.4s1 .4 2 .4c1.5 0 3-.9 3-2.7 0-2.4-2.4-4.8-5-4.8Z" fill="currentColor" fill-opacity="0.2"/></svg>',
+        star: '<svg class="icon-sm" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"><path d="M12 3l2.7 5.5 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.8 1-6.1-4.4-4.3 6.1-.9L12 3Z" fill="currentColor" fill-opacity="0.2"/></svg>',
+        wind: '<svg class="icon-sm" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M3 9h11.5a2.5 2.5 0 1 0-2.4-3.2M3 13h15a2.5 2.5 0 1 1-2.4 3.2M3 17h7.5"/></svg>',
+        mic: '<svg class="icon-sm" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><rect x="9" y="3" width="6" height="10" rx="3" fill="currentColor" fill-opacity="0.2"/><path d="M5.5 11a6.5 6.5 0 0 0 13 0M12 17.5V21M9 21h6"/></svg>',
+        arrowLeft: '<svg class="icon-sm" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M15 18l-6-6 6-6"/></svg>',
+        arrowRight: '<svg class="icon-sm" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18l6-6-6-6"/></svg>',
+        arrowUp: '<svg class="icon-sm" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M18 15l-6-6-6 6"/></svg>',
+        rotate: '<svg class="icon-sm" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a9 9 0 1 1-3-6.7L21 8"/><path d="M21 3v5h-5"/></svg>',
+        wave: '<svg class="icon-sm" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M3 12c2.5-4.5 4.5-4.5 6.5 0s4 4.5 6.5 0 3.5-4.5 5 0"/></svg>'
+      };
+
+      document.querySelectorAll('[data-icon]').forEach(el => {
+        const k = el.getAttribute('data-icon');
+        if (ICONS[k]) el.innerHTML = ICONS[k];
+      });
+
+      /* ===================================================================
+         2. СОСТОЯНИЕ И БЕЗОПАСНОЕ ХРАНЕНИЕ
+      =================================================================== */
+      const STORAGE_KEY = 'lux_invite_v6_data';
+      const RSVP_KEY = 'lux_invite_v6_rsvp';
+      const THEME_KEY = 'lux_invite_v6_theme';
+      const PET_KEY = 'lux_invite_v6_pets';
+
+      const DEFAULT_DATA = {
+        celebrant: 'Элина',
+        celebrantGen: 'Элины',
+        age: '11',
+        title: 'Happy Birthday',
+        guest: 'дорогого гостя',
+        start: '2026-12-26T15:00',
+        place: 'Дома',
+        addr: 'Пермь, ул. Целинная, 59 к3, 2 подъезд, 5 этаж, кв. 136',
+        coverGif: 'gif/Gemini_Generated_Gif_69687b4d6328b044.gif',
+        orgTg: 'ElinaHappyBirthdayBot',
+        orgEmail: '',
+        greeting: 'Приглашение на тёплый и сияющий день рождения с танцами, играми и сюрпризами.',
+        secret: 'Пусть каждый твой день начинается с улыбки и хорошего настроения!',
+        schedule: [
+          { time: '15:00', icon: 'camera', title: 'Сбор гостей и фотозона', desc: 'Лёгкие напитки, блестящие аксессуары и первые кадры у диско-шара.' },
+          { time: '16:00', icon: 'music', title: 'Диско-батл и игры', desc: 'С 16:00 до 18:00 — любимые треки, танцы, квиз и весёлые задания.' },
+          { time: '18:00', icon: 'cake', title: 'Торт и желания', desc: 'Свечи, загаданное желание и праздничный десерт.' },
+          { time: '18:45', icon: 'gift', title: 'Сюрприз и финал', desc: 'Финальный фотосет и обнимашки до 19:00.' }
+        ]
+      };
+
+      const WISHES = [
+        'Пусть каждый твой день начинается с улыбки и хорошего настроения!',
+        'Желаю верных друзей, с которыми всегда весело и легко.',
+        'Пусть все самые заветные мечты обязательно сбываются!',
+        'Побольше приключений, крутых поездок и ярких воспоминаний!',
+        'Пусть учёба даётся легко, а оценки только радуют!',
+        'Желаю море смеха и ни капельки скуки в этом году!',
+        'Пусть рядом всегда будут те, кто верит в тебя и поддерживает.',
+        'Желаю найти хобби, которое будет зажигать глаза каждый день!',
+        'Пусть каждый сюрприз в жизни оказывается приятным и добрым.',
+        'Побольше солнечных выходных и уютных вечеров с близкими!',
+        'Пусть в жизни всегда хватает места для танцев и любимой музыки!',
+        'Желаю смелости пробовать новое и не бояться больших идей.',
+        'Пусть удача всегда ходит с тобой за руку!',
+        'Побольше вкусняшек, тёплых обнимашек и весёлых праздников!',
+        'Пусть каждая задача решается быстро и с улыбкой!',
+        'Желаю ярких побед — и маленьких, и самых больших!',
+        'Пусть твой телефон хранит только крутые фото и добрые сообщения.',
+        'Желаю крепкого здоровья и нескончаемой энергии!',
+        'Пусть каждый день дарит повод сказать: «Вот это было здорово!»',
+        'Желаю, чтобы этот год стал самым классным из всех, что были!'
+      ];
+
+      const SWATCHES = [
+        { name: 'Чёрный', hex: '#1E242D', tip: 'Чёрный — стильная и уютная база, отлично смотрится с серебристыми акцентами.' },
+        { name: 'Серый', hex: '#94A3B8', tip: 'Серый — мягкий, спокойный и очень комфортный оттенок для пижамного вечера.' },
+        { name: 'Бежевый', hex: '#E0CBB4', tip: 'Бежевый — тёплый и нежный цвет, добавит уюта на общих фото.' },
+        { name: 'Голубой', hex: '#8BC3F5', tip: 'Голубой — главный оттенок праздника, прекрасно сочетается с блеском диско-шара.' },
+        { name: 'Розовый', hex: '#F4B8D0', tip: 'Розовый — лёгкий, нарядный и праздничный цвет для хорошего настроения.' }
+      ];
+
+      function escapeHtml(s) {
+        return String(s || '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+      }
+
+      function encodeHash(obj) {
+        const bytes = new TextEncoder().encode(JSON.stringify(obj));
+        let bin = '';
+        bytes.forEach(b => { bin += String.fromCharCode(b); });
+        return btoa(bin).replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, '');
+      }
+
+      function decodeHash(str) {
+        const bin = atob(str.replace(/-/g, '+').replace(/_/g, '/'));
+        const bytes = new Uint8Array(bin.length);
+        for (let i = 0; i < bin.length; i++) bytes[i] = bin.charCodeAt(i);
+        return JSON.parse(new TextDecoder().decode(bytes));
+      }
+
+      function loadState() {
+        try {
+          if (location.hash && location.hash.startsWith('#data=')) {
+            const p = decodeHash(location.hash.slice(6));
+            if (p && typeof p === 'object') return { ...DEFAULT_DATA, ...p, schedule: Array.isArray(p.schedule) ? p.schedule : DEFAULT_DATA.schedule };
+          }
+        } catch (e) {}
+        try {
+          const raw = localStorage.getItem(STORAGE_KEY);
+          if (raw) {
+            const p = JSON.parse(raw);
+            return { ...DEFAULT_DATA, ...p, schedule: Array.isArray(p.schedule) ? p.schedule : DEFAULT_DATA.schedule };
+          }
+        } catch (e) {}
+        return JSON.parse(JSON.stringify(DEFAULT_DATA));
+      }
+
+      let state = loadState();
+      let rsvpData = null;
+      let rsvpStatus = 'С удовольствием приду';
+      let petCount = 0;
+      let poppedCount = 0;
+      let soundOn = true;
+
+      try {
+        const sr = localStorage.getItem(RSVP_KEY);
+        if (sr) rsvpData = JSON.parse(sr);
+        petCount = parseInt(localStorage.getItem(PET_KEY) || '0', 10) || 0;
+      } catch (e) {}
+
+      function saveState() {
+        try { localStorage.setItem(STORAGE_KEY, JSON.stringify(state)); } catch (e) {}
+      }
+
+      /* ===================================================================
+         3. ТОСТ, БУФЕР ОБМЕНА И WEB AUDIO
+      =================================================================== */
+      const toastEl = document.getElementById('toast');
+      const toastIconEl = document.getElementById('toast-icon');
+      const toastTextEl = document.getElementById('toast-text');
+      let toastTimer = null;
+
+      function showToast(msg, icon = 'check') {
+        toastIconEl.innerHTML = ICONS[icon] || ICONS.check;
+        toastTextEl.textContent = msg;
+        toastEl.classList.add('show');
+        clearTimeout(toastTimer);
+        toastTimer = setTimeout(() => toastEl.classList.remove('show'), 2600);
+      }
+
+      function copyText(text, msg) {
+        try {
+          if (navigator.clipboard && navigator.clipboard.writeText) {
+            navigator.clipboard.writeText(text).then(() => showToast(msg)).catch(() => fallbackCopy(text, msg));
+            return;
+          }
+        } catch (e) {}
+        fallbackCopy(text, msg);
+      }
+
+      function fallbackCopy(text, msg) {
+        try {
+          const ta = document.createElement('textarea');
+          ta.value = text;
+          ta.style.position = 'fixed';
+          ta.style.opacity = '0';
+          document.body.appendChild(ta);
+          ta.select();
+          document.execCommand('copy');
+          document.body.removeChild(ta);
+          showToast(msg);
+        } catch (e) {
+          showToast('Не удалось скопировать', 'close');
+        }
+      }
+
+      let audioCtx = null;
+      let audioMaster = null;
+      let audioDelay = null;
+      let noiseBuf = null;
+
+      function getAudio() {
+        try {
+          if (!audioCtx) {
+            const AC = window.AudioContext || window.webkitAudioContext;
+            if (AC) {
+              audioCtx = new AC();
+              const lp = audioCtx.createBiquadFilter();
+              lp.type = 'lowpass';
+              lp.frequency.setValueAtTime(2200, audioCtx.currentTime);
+              lp.Q.setValueAtTime(0.5, audioCtx.currentTime);
+
+              const gain = audioCtx.createGain();
+              gain.gain.setValueAtTime(0.75, audioCtx.currentTime);
+
+              const delay = audioCtx.createDelay(0.5);
+              delay.delayTime.setValueAtTime(0.22, audioCtx.currentTime);
+              const fb = audioCtx.createGain();
+              fb.gain.setValueAtTime(0.22, audioCtx.currentTime);
+              const dWet = audioCtx.createGain();
+              dWet.gain.setValueAtTime(0.18, audioCtx.currentTime);
+              delay.connect(fb);
+              fb.connect(delay);
+              delay.connect(dWet);
+              dWet.connect(gain);
+
+              lp.connect(gain);
+              gain.connect(audioCtx.destination);
+              audioMaster = lp;
+              audioDelay = delay;
+
+              const len = audioCtx.sampleRate * 0.4;
+              noiseBuf = audioCtx.createBuffer(1, len, audioCtx.sampleRate);
+              const d = noiseBuf.getChannelData(0);
+              for (let i = 0; i < len; i++) d[i] = (Math.random() * 2 - 1) * 0.5;
+            }
+          }
+          if (audioCtx && audioCtx.state === 'suspended') audioCtx.resume().catch(() => {});
+        } catch (e) {}
+        return audioCtx;
+      }
+
+      const WARM_SCALE = [523.25, 587.33, 659.25, 783.99, 880.0, 1046.5];
+      function snapToWarmFreq(freq) {
+        if (!freq || freq < 260) return 261.63;
+        let best = WARM_SCALE[0];
+        let minDiff = Infinity;
+        for (let i = 0; i < WARM_SCALE.length; i++) {
+          const d = Math.abs(WARM_SCALE[i] - freq);
+          if (d < minDiff) { minDiff = d; best = WARM_SCALE[i]; }
+        }
+        return best;
+      }
+
+      function playTone(freq, dur = 0.42, vol = 0.04) {
+        if (!soundOn) return;
+        try {
+          const ctx = getAudio();
+          if (!ctx || !audioMaster) return;
+          const now = ctx.currentTime;
+          const f = snapToWarmFreq(freq);
+          const d = Math.max(0.32, dur * 2.1);
+
+          const osc1 = ctx.createOscillator();
+          const g1 = ctx.createGain();
+          osc1.type = 'sine';
+          osc1.frequency.setValueAtTime(f, now);
+          g1.gain.setValueAtTime(0.0001, now);
+          g1.gain.linearRampToValueAtTime(vol, now + 0.022);
+          g1.gain.exponentialRampToValueAtTime(0.0001, now + d);
+          osc1.connect(g1);
+          g1.connect(audioMaster);
+          if (audioDelay) g1.connect(audioDelay);
+
+          const osc2 = ctx.createOscillator();
+          const g2 = ctx.createGain();
+          osc2.type = 'sine';
+          osc2.frequency.setValueAtTime(f * 2, now);
+          g2.gain.setValueAtTime(0.0001, now);
+          g2.gain.linearRampToValueAtTime(vol * 0.16, now + 0.015);
+          g2.gain.exponentialRampToValueAtTime(0.0001, now + d * 0.5);
+          osc2.connect(g2);
+          g2.connect(audioMaster);
+
+          osc1.start(now);
+          osc2.start(now);
+          osc1.stop(now + d + 0.05);
+          osc2.stop(now + d + 0.05);
+        } catch (e) {}
+      }
+
+      function playBreath() {
+        if (!soundOn) return;
+        try {
+          const ctx = getAudio();
+          if (!ctx || !noiseBuf || !audioMaster) return;
+          const now = ctx.currentTime;
+          const src = ctx.createBufferSource();
+          src.buffer = noiseBuf;
+          const bp = ctx.createBiquadFilter();
+          bp.type = 'bandpass';
+          bp.frequency.setValueAtTime(900, now);
+          bp.frequency.exponentialRampToValueAtTime(420, now + 0.25);
+          bp.Q.setValueAtTime(1.2, now);
+          const g = ctx.createGain();
+          g.gain.setValueAtTime(0.001, now);
+          g.gain.linearRampToValueAtTime(0.08, now + 0.03);
+          g.gain.exponentialRampToValueAtTime(0.0001, now + 0.28);
+          src.connect(bp); bp.connect(g); g.connect(audioMaster);
+          src.start(now); src.stop(now + 0.3);
+        } catch (e) {}
+      }
+
+      function playPop() {
+        if (!soundOn) return;
+        try {
+          const ctx = getAudio();
+          if (!ctx || !noiseBuf || !audioMaster) return;
+          const now = ctx.currentTime;
+          const src = ctx.createBufferSource();
+          src.buffer = noiseBuf;
+          const lp = ctx.createBiquadFilter();
+          lp.type = 'lowpass';
+          lp.frequency.setValueAtTime(1100, now);
+          const g = ctx.createGain();
+          g.gain.setValueAtTime(0.12, now);
+          g.gain.exponentialRampToValueAtTime(0.0001, now + 0.09);
+          src.connect(lp); lp.connect(g); g.connect(audioMaster);
+          src.start(now); src.stop(now + 0.11);
+        } catch (e) {}
+      }
+
+      function playChord() {
+        [523.25, 659.25, 783.99, 987.77, 1174.66].forEach((f, i) => {
+          setTimeout(() => playTone(f, 0.58, 0.03), i * 80);
+        });
+      }
+
+      const soundSlot = document.getElementById('sound-icon-slot');
+      const soundLabel = document.getElementById('sound-label');
+      function updateSoundUI() {
+        soundSlot.innerHTML = soundOn ? ICONS.soundOn : ICONS.soundOff;
+        soundLabel.textContent = soundOn ? 'Звук' : 'Тихо';
+      }
+      updateSoundUI();
+      document.getElementById('sound-toggle').addEventListener('click', () => {
+        soundOn = !soundOn;
+        updateSoundUI();
+        if (soundOn) playTone(660, 0.1);
+      });
+
+      /* ===================================================================
+         4. ТЕМА (ДЕНЬ / НОЧНОЕ ДИСКО)
+      =================================================================== */
+      const themeSlot = document.getElementById('theme-icon-slot');
+      const themeLabel = document.getElementById('theme-label');
+      function applyTheme(t) {
+        document.documentElement.setAttribute('data-theme', t);
+        themeSlot.innerHTML = t === 'dark' ? ICONS.sun : ICONS.moon;
+        themeLabel.textContent = t === 'dark' ? 'День' : 'Ночь';
+        try { localStorage.setItem(THEME_KEY, t); } catch (e) {}
+      }
+      try { applyTheme(localStorage.getItem(THEME_KEY) === 'dark' ? 'dark' : 'light'); } catch (e) { applyTheme('light'); }
+      document.getElementById('theme-toggle').addEventListener('click', () => {
+        applyTheme(document.documentElement.getAttribute('data-theme') === 'dark' ? 'light' : 'dark');
+        playTone(580, 0.09);
+      });
+
+      /* ===================================================================
+         5. КОНФЕТТИ
+      =================================================================== */
+      const cfCanvas = document.getElementById('confetti-canvas');
+      const cfCtx = cfCanvas.getContext('2d');
+      let confetti = [], cfRun = false;
+
+      function resizeCf() {
+        cfCanvas.width = window.innerWidth;
+        cfCanvas.height = window.innerHeight;
+      }
+      resizeCf();
+
+      function launchConfetti(ox, oy, count = 48) {
+        const cols = ['#A8D4FF', '#4C8BE0', '#C4BAF5', '#8378E8', '#E2E8F0', '#FFFFFF'];
+        for (let i = 0; i < count; i++) {
+          const a = Math.random() * Math.PI * 2;
+          const sp = 2.5 + Math.random() * 6;
+          confetti.push({
+            x: ox, y: oy, vx: Math.cos(a) * sp, vy: Math.sin(a) * sp - 3,
+            sz: 5 + Math.random() * 5, rot: Math.random() * 6, vr: (Math.random() - 0.5) * 0.25,
+            c: cols[i % cols.length], alpha: 1
+          });
+        }
+        if (!cfRun) { cfRun = true; requestAnimationFrame(stepCf); }
+      }
+
+      function stepCf() {
+        cfCtx.clearRect(0, 0, cfCanvas.width, cfCanvas.height);
+        confetti = confetti.filter(p => p.alpha > 0.02 && p.y < cfCanvas.height + 30);
+        confetti.forEach(p => {
+          p.x += p.vx; p.y += p.vy; p.vy += 0.14; p.rot += p.vr; p.alpha -= 0.012;
+          cfCtx.save();
+          cfCtx.globalAlpha = Math.max(0, p.alpha);
+          cfCtx.translate(p.x, p.y);
+          cfCtx.rotate(p.rot);
+          cfCtx.fillStyle = p.c;
+          cfCtx.fillRect(-p.sz / 2, -p.sz / 3, p.sz, p.sz * 0.6);
+          cfCtx.restore();
+        });
+        if (confetti.length > 0) requestAnimationFrame(stepCf);
+        else { cfRun = false; cfCtx.clearRect(0, 0, cfCanvas.width, cfCanvas.height); }
+      }
+
+      /* ===================================================================
+         6. ОБЛОЖКА ОТКРЫТИЯ
+      =================================================================== */
+      try { if ('scrollRestoration' in history) history.scrollRestoration = 'manual'; } catch (e) {}
+      function scrollToTopNow() {
+        try { window.scrollTo({ top: 0, left: 0, behavior: 'auto' }); } catch (e) { window.scrollTo(0, 0); }
+        document.documentElement.scrollTop = 0;
+        document.body.scrollTop = 0;
+      }
+
+      document.getElementById('open-cover-btn').addEventListener('click', () => {
+        playChord();
+        document.getElementById('cover').classList.add('is-opened');
+        document.body.classList.remove('lock-scroll');
+        scrollToTopNow();
+        setTimeout(scrollToTopNow, 40);
+        launchConfetti(window.innerWidth / 2, window.innerHeight * 0.44, 60);
+        setTimeout(() => initScratch(), 120);
+      });
+
+      /* ===================================================================
+         7. 3D-ДИСКО-ШАР
+      =================================================================== */
+      const spCanvas = document.getElementById('disco-sphere');
+      const spCtx = spCanvas.getContext('2d');
+      const spGlow = document.getElementById('sphere-glow');
+      let spAngle = 0, spVel = 0.005, spDrag = false, spLastX = 0;
+
+      const spRings = [];
+      for (let i = 1; i < 16; i++) {
+        const lat = (i / 16) * Math.PI - Math.PI / 2;
+        const r = Math.cos(lat);
+        spRings.push({ lat, r, cnt: Math.max(8, Math.round(r * 28)), dLat: (Math.PI / 16) * 0.9 });
+      }
+
+      function drawSphere() {
+        const dark = document.documentElement.getAttribute('data-theme') === 'dark';
+        const w = spCanvas.width, h = spCanvas.height;
+        const cx = w / 2, cy = h / 2, R = Math.min(w, h) * 0.45;
+        spCtx.clearRect(0, 0, w, h);
+
+        spCtx.beginPath();
+        spCtx.arc(cx, cy, R, 0, Math.PI * 2);
+        const bg = spCtx.createRadialGradient(cx - R * 0.3, cy - R * 0.35, 8, cx, cy, R);
+        if (dark) { bg.addColorStop(0, '#DCEEFF'); bg.addColorStop(0.6, '#5874A3'); bg.addColorStop(1, '#1A2542'); }
+        else { bg.addColorStop(0, '#FFFFFF'); bg.addColorStop(0.55, '#C8D8EE'); bg.addColorStop(1, '#8FA6C8'); }
+        spCtx.fillStyle = bg;
+        spCtx.fill();
+
+        for (let i = 0; i < spRings.length; i++) {
+          const rg = spRings[i];
+          const y0 = Math.sin(rg.lat);
+          const dLon = (Math.PI * 2) / rg.cnt;
+          for (let j = 0; j < rg.cnt; j++) {
+            const lon = j * dLon + spAngle;
+            const x = Math.sin(lon) * rg.r, z = Math.cos(lon) * rg.r;
+            if (z <= -0.02) continue;
+            const ndl = Math.max(0, x * -0.45 + y0 * -0.55 + z * 0.7);
+            const sh = Math.sin(j * 3.5 + i * 2 + spAngle * 2) * 0.5 + 0.5;
+            const hue = sh > 0.6 ? 250 : 210;
+            const lum = Math.min(98, (dark ? 30 : 56) + ndl * 44 + (sh > 0.85 ? 20 : 0));
+            const fw = Math.max(2, dLon * rg.r * R * Math.max(0.3, z) * 0.88);
+            const fh = Math.max(2, rg.dLat * R * 0.88);
+            spCtx.fillStyle = `hsl(${hue}, ${40 + sh * 30}%, ${lum}%)`;
+            spCtx.fillRect(cx + x * R - fw / 2, cy + y0 * R - fh / 2, fw, fh);
+          }
+        }
+
+        if (!spDrag) {
+          spAngle += spVel;
+          spVel = spVel * 0.96 + 0.005 * 0.04;
+        }
+        spGlow.style.opacity = Math.min(0.75, 0.2 + Math.abs(spVel) * 6).toFixed(2);
+        requestAnimationFrame(drawSphere);
+      }
+
+      spCanvas.addEventListener('pointerdown', (e) => { spDrag = true; spLastX = e.clientX; try { spCanvas.setPointerCapture(e.pointerId); } catch (er) {} });
+      spCanvas.addEventListener('pointermove', (e) => { if (!spDrag) return; const dx = e.clientX - spLastX; spLastX = e.clientX; spVel = dx * 0.014; spAngle += spVel; });
+      spCanvas.addEventListener('pointerup', () => { spDrag = false; if (Math.abs(spVel) > 0.04) playTone(780, 0.16, 0.03); });
+
+      /* ===================================================================
+         8. ХРОМИРОВАННАЯ СОБАЧКА
+      =================================================================== */
+      const dogCard = document.getElementById('dog-card');
+      const dogStage = document.getElementById('dog-stage');
+      const dogMsg = document.getElementById('dog-msg');
+      const dogCountEl = document.getElementById('dog-count');
+      const DOG_PHRASES = ['Ещё разок!', 'Какое счастье!', 'Гав-блеск!', 'Лучший праздник!', 'Ой, щекотно!'];
+      dogCountEl.textContent = String(petCount);
+
+      function petDog() {
+        petCount++;
+        dogCountEl.textContent = String(petCount);
+        try { localStorage.setItem(PET_KEY, String(petCount)); } catch (e) {}
+        dogMsg.textContent = DOG_PHRASES[petCount % DOG_PHRASES.length];
+        dogCard.classList.remove('petting');
+        void dogCard.offsetWidth;
+        dogCard.classList.add('petting');
+        playTone(620, 0.12, 0.035);
+        for (let i = 0; i < 4; i++) {
+          const s = document.createElement('span');
+          s.className = 'dog-sparkle';
+          s.style.left = `${38 + Math.random() * 44}%`;
+          s.style.top = `${18 + Math.random() * 42}%`;
+          s.style.setProperty('--tx', `${(Math.random() - 0.5) * 56}px`);
+          s.style.setProperty('--ty', `${-16 - Math.random() * 28}px`);
+          s.style.color = i % 2 === 0 ? 'var(--accent-blue)' : 'var(--accent-lav)';
+          s.innerHTML = '<svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.4 7.6L22 12l-7.6 2.4L12 22l-2.4-7.6L2 12l7.6-2.4L12 2z"/></svg>';
+          dogStage.appendChild(s);
+          setTimeout(() => s.remove(), 750);
+        }
+      }
+      dogCard.addEventListener('click', petDog);
+      dogCard.addEventListener('keydown', (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); petDog(); } });
+
+      /* ===================================================================
+         9. ЛОПАЮЩИЕСЯ ВОЗДУШНЫЕ ШАРЫ
+      =================================================================== */
+      const B_COLS = [['#FFFFFF', '#DCEEFF', '#6BA4F0'], ['#FFFFFF', '#ECE8FF', '#998FF0'], ['#FFFFFF', '#F4F7FB', '#B6C5DC'], ['#FFFFFF', '#E3EBF6', '#8BA2C4']];
+      document.querySelectorAll('.balloon').forEach((el, i) => {
+        const p = B_COLS[i % B_COLS.length];
+        el.innerHTML = `<svg width="54" height="76" viewBox="0 0 54 76" aria-hidden="true"><defs><radialGradient id="bg${i}" cx="35%" cy="28%" r="72%"><stop offset="0%" stop-color="${p[0]}"/><stop offset="50%" stop-color="${p[1]}"/><stop offset="100%" stop-color="${p[2]}"/></radialGradient></defs><path d="M27 52 C25 60, 30 66, 26 74" stroke="#A6B7D0" stroke-width="1.2" fill="none"/><ellipse cx="27" cy="27" rx="19" ry="23" fill="url(#bg${i})" stroke="rgba(255,255,255,0.9)" stroke-width="1"/><ellipse cx="19" cy="18" rx="4" ry="8" transform="rotate(24 19 18)" fill="rgba(255,255,255,0.72)"/></svg>`;
+        const pop = () => {
+          if (el.classList.contains('popped')) return;
+          const r = el.getBoundingClientRect();
+          el.classList.add('popped');
+          poppedCount++;
+          document.getElementById('balloon-stat').textContent = `Лопнуло шаров: ${poppedCount}`;
+          playPop();
+          launchConfetti(r.left + r.width / 2, r.top + r.height / 2, 18);
+          setTimeout(() => el.classList.remove('popped'), 6500);
+        };
+        el.addEventListener('click', pop);
+        el.addEventListener('keydown', (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); pop(); } });
+      });
+
+      /* ===================================================================
+         10. РЕНДЕР ДАННЫХ, ТАЙМЕР И ЭКСПОРТ В КАЛЕНДАРЬ (.ICS)
+      =================================================================== */
+      const RU_MONTHS_GEN = ['января', 'февраля', 'марта', 'апреля', 'мая', 'июня', 'июля', 'августа', 'сентября', 'октября', 'ноября', 'декабря'];
+      const RU_WEEKDAYS = ['воскресенье', 'понедельник', 'вторник', 'среда', 'четверг', 'пятница', 'суббота'];
+
+      function formatDate(iso) {
+        const d = new Date(iso);
+        if (isNaN(d.getTime())) return { full: '26 декабря 2026', weekday: 'суббота', time: '15:00' };
+        const pad = n => String(n).padStart(2, '0');
+        return {
+          full: `${d.getDate()} ${RU_MONTHS_GEN[d.getMonth()]} ${d.getFullYear()}`,
+          weekday: RU_WEEKDAYS[d.getDay()],
+          time: `${pad(d.getHours())}:${pad(d.getMinutes())}`
+        };
+      }
+
+      function renderAll() {
+        const dt = formatDate(state.start);
+        const age = state.age || '11';
+        const gen = state.celebrantGen || state.celebrant;
+        document.getElementById('cover-age').textContent = age;
+        document.getElementById('cover-title').textContent = state.title || 'Happy Birthday';
+        document.getElementById('cover-guest').textContent = state.guest;
+        document.getElementById('cover-celebrant-gen').textContent = gen;
+        const coverGifEl = document.getElementById('cover-bg-gif');
+        if (coverGifEl) {
+          if (state.coverGif && state.coverGif.trim()) {
+            coverGifEl.style.display = 'block';
+            coverGifEl.src = state.coverGif.trim();
+          } else {
+            coverGifEl.style.display = 'none';
+          }
+        }
+        document.getElementById('hero-eyebrow').textContent = `День рождения 23.12 · Празднуем 26.12`;
+        document.getElementById('hero-age').textContent = age;
+        document.getElementById('hero-greeting').innerHTML = `Приглашение для <strong>${escapeHtml(state.guest)}</strong> на день рождения <strong>${escapeHtml(gen)}</strong>. ${escapeHtml(state.greeting)}`;
+        document.getElementById('det-date').textContent = dt.full;
+        document.getElementById('det-weekday').textContent = `${dt.weekday} · ДР 23.12`;
+        document.getElementById('det-time').textContent = `${dt.time} – 19:00`;
+        document.getElementById('det-place').textContent = state.place;
+        document.getElementById('det-addr').textContent = state.addr;
+        document.getElementById('det-celebrant').textContent = state.celebrant;
+        document.getElementById('det-guest-line').textContent = `Ждём: ${state.guest}`;
+        if (state.secret && state.secret.trim()) {
+          document.getElementById('secret-text').textContent = state.secret;
+        }
+        document.getElementById('footer-brand').textContent = `День рождения ${gen} · ${age} лет`;
+        document.getElementById('quest-subtitle').textContent = `Помоги имениннице (${state.celebrant}) собрать подарки, задуть 11 свечей и зажечь на танцполе.`;
+
+        const tl = document.getElementById('timeline-list');
+        tl.innerHTML = '';
+        (state.schedule || []).forEach((it, idx) => {
+          const lav = idx % 2 === 1;
+          const ic = ICONS[it.icon] ? it.icon : 'sparkles';
+          const row = document.createElement('div');
+          row.className = 'timeline-row';
+          row.innerHTML = `
+            <div class="tl-time-col tabular">${escapeHtml(it.time)}</div>
+            <div class="tl-rail-col"><div class="tl-dot"></div><div class="tl-line"></div></div>
+            <article class="card tl-card">
+              <span class="tl-time-pill tabular">${escapeHtml(it.time)}</span>
+              <div class="tl-card-head">
+                <div class="squircle ${lav ? 'lav' : ''}">${ICONS[ic]}</div>
+                <h3 class="tl-title">${escapeHtml(it.title)}</h3>
+              </div>
+              <p class="tl-desc">${escapeHtml(it.desc)}</p>
+            </article>
+          `;
+          tl.appendChild(row);
+        });
+
+        updateCountdown();
+        if (rsvpData) renderTicket(rsvpData);
+      }
+
+      const swGrid = document.getElementById('swatches-grid');
+      const dressTip = document.getElementById('dress-tip-text');
+      SWATCHES.forEach((sw, i) => {
+        const b = document.createElement('button');
+        b.type = 'button';
+        b.className = 'swatch-btn' + (i === 1 ? ' active' : '');
+        b.innerHTML = `<span class="swatch-orb" style="background-color:${sw.hex};"></span><span class="swatch-name">${sw.name}</span>`;
+        b.addEventListener('click', () => {
+          swGrid.querySelectorAll('.swatch-btn').forEach(x => x.classList.remove('active'));
+          b.classList.add('active');
+          dressTip.textContent = sw.tip;
+          playTone(620, 0.08);
+        });
+        swGrid.appendChild(b);
+      });
+
+      function updateCountdown() {
+        const target = new Date(state.start).getTime();
+        const diff = target - Date.now();
+        const grid = document.getElementById('countdown-grid');
+        const msg = document.getElementById('cd-started');
+        if (isNaN(target) || diff <= 0) {
+          grid.style.display = 'none';
+          msg.style.display = 'block';
+          return;
+        }
+        grid.style.display = 'grid';
+        msg.style.display = 'none';
+        const pad = n => String(n).padStart(2, '0');
+        document.getElementById('cd-days').textContent = pad(Math.floor(diff / 86400000));
+        document.getElementById('cd-hours').textContent = pad(Math.floor((diff % 86400000) / 3600000));
+        document.getElementById('cd-mins').textContent = pad(Math.floor((diff % 3600000) / 60000));
+        document.getElementById('cd-secs').textContent = pad(Math.floor((diff % 60000) / 1000));
+      }
+
+      document.getElementById('btn-copy-addr').addEventListener('click', () => {
+        copyText(`${state.place}, ${state.addr}`, 'Адрес скопирован!');
+      });
+
+      document.getElementById('btn-ics').addEventListener('click', () => {
+        try {
+          const d = new Date(state.start);
+          if (isNaN(d.getTime())) { showToast('Некорректная дата события', 'close'); return; }
+          const pad = n => String(n).padStart(2, '0');
+          const fmt = x => `${x.getUTCFullYear()}${pad(x.getUTCMonth() + 1)}${pad(x.getUTCDate())}T${pad(x.getUTCHours())}${pad(x.getUTCMinutes())}00Z`;
+          const end = new Date(d.getTime() + 4 * 3600000);
+          const ics = ['BEGIN:VCALENDAR', 'VERSION:2.0', 'BEGIN:VEVENT', `DTSTART:${fmt(d)}`, `DTEND:${fmt(end)}`, `SUMMARY:День рождения ${state.celebrantGen}`, `LOCATION:${state.place}, ${state.addr}`, 'END:VEVENT', 'END:VCALENDAR'].join('\r\n');
+          const blob = new Blob([ics], { type: 'text/calendar;charset=utf-8' });
+          const url = URL.createObjectURL(blob);
+          const a = document.createElement('a');
+          a.href = url;
+          a.download = 'birthday-11.ics';
+          document.body.appendChild(a);
+          a.click();
+          document.body.removeChild(a);
+          setTimeout(() => URL.revokeObjectURL(url), 1000);
+          showToast('Событие скачано (.ics)');
+        } catch (e) { showToast('Не удалось создать файл', 'close'); }
+      });
+
+      /* ===================================================================
+         11. СКРЕТЧ-КАРТА
+      =================================================================== */
+      const scCanvas = document.getElementById('scratch-canvas');
+      const scCtx = scCanvas.getContext('2d');
+      const scProg = document.getElementById('scratch-progress');
+      let scDraw = false, scDone = false, currentWishIdx = 0;
+
+      function nextWish() {
+        currentWishIdx = (currentWishIdx + 1) % WISHES.length;
+        state.secret = WISHES[currentWishIdx];
+        document.getElementById('secret-text').textContent = state.secret;
+      }
+
+      function initScratch() {
+        const rect = scCanvas.parentElement.getBoundingClientRect();
+        const w = Math.max(240, Math.round(rect.width || 600));
+        const h = Math.max(150, Math.round(rect.height || 160));
+        const dpr = Math.min(2, window.devicePixelRatio || 1);
+        scCanvas.width = Math.round(w * dpr);
+        scCanvas.height = Math.round(h * dpr);
+        scCtx.setTransform(dpr, 0, 0, dpr, 0, 0);
+        scDone = false;
+        scCanvas.style.opacity = '1';
+        scCanvas.style.pointerEvents = 'auto';
+
+        const grad = scCtx.createLinearGradient(0, 0, w, h);
+        grad.addColorStop(0, '#D4DCE8');
+        grad.addColorStop(0.5, '#BCC8DA');
+        grad.addColorStop(1, '#DCE5F2');
+        scCtx.globalCompositeOperation = 'source-over';
+        scCtx.fillStyle = grad;
+        scCtx.fillRect(0, 0, w, h);
+
+        scCtx.strokeStyle = 'rgba(255, 255, 255, 0.35)';
+        scCtx.lineWidth = 1;
+        for (let i = 0; i < 42; i++) {
+          const y = (i / 42) * h;
+          scCtx.beginPath();
+          scCtx.moveTo(0, y);
+          scCtx.lineTo(w, y + (i % 2 === 0 ? 4 : -4));
+          scCtx.stroke();
+        }
+
+        scCtx.fillStyle = '#334155';
+        scCtx.font = '600 14px Onest, sans-serif';
+        scCtx.textAlign = 'center';
+        scCtx.textBaseline = 'middle';
+        scCtx.fillText('Сотри пальцем или мышкой', w / 2, h / 2);
+        scProg.textContent = 'Стёрто: 0%';
+      }
+
+      function revealScratch() {
+        if (scDone) return;
+        scDone = true;
+        scCanvas.style.opacity = '0';
+        scCanvas.style.pointerEvents = 'none';
+        scProg.textContent = 'Стёрто: 100%';
+        playChord();
+        const r = scCanvas.getBoundingClientRect();
+        launchConfetti(r.left + r.width / 2, r.top + r.height / 2, 26);
+      }
+
+      function scratchAt(e) {
+        if (scDone) return;
+        const r = scCanvas.getBoundingClientRect();
+        const dpr = Math.min(2, window.devicePixelRatio || 1);
+        const x = (e.clientX - r.left) * (scCanvas.width / (r.width * dpr));
+        const y = (e.clientY - r.top) * (scCanvas.height / (r.height * dpr));
+        scCtx.globalCompositeOperation = 'destination-out';
+        scCtx.beginPath();
+        scCtx.arc(x, y, 24, 0, Math.PI * 2);
+        scCtx.fill();
+      }
+
+      function checkScratchPct() {
+        if (scDone) return;
+        try {
+          const data = scCtx.getImageData(0, 0, scCanvas.width, scCanvas.height).data;
+          let cleared = 0, total = 0;
+          for (let i = 3; i < data.length; i += 32) {
+            total++;
+            if (data[i] < 128) cleared++;
+          }
+          const pct = Math.round((cleared / Math.max(1, total)) * 100);
+          scProg.textContent = `Стёрто: ${Math.min(100, pct)}%`;
+          if (pct >= 45) revealScratch();
+        } catch (er) {}
+      }
+
+      scCanvas.addEventListener('pointerdown', (e) => {
+        scDraw = true;
+        try { scCanvas.setPointerCapture(e.pointerId); } catch (er) {}
+        scratchAt(e);
+      });
+      scCanvas.addEventListener('pointermove', (e) => {
+        if (!scDraw) return;
+        scratchAt(e);
+        if (Math.random() < 0.25) checkScratchPct();
+      });
+      ['pointerup', 'pointercancel', 'pointerleave'].forEach(ev => {
+        scCanvas.addEventListener(ev, () => {
+          if (scDraw) { scDraw = false; checkScratchPct(); }
+        });
+      });
+
+      document.getElementById('scratch-reveal').addEventListener('click', revealScratch);
+      document.getElementById('scratch-reset').addEventListener('click', () => {
+        nextWish();
+        initScratch();
+        playTone(620, 0.12, 0.03);
+      });
+
+      /* ===================================================================
+         12. МИНИ-ИГРА «КВЕСТ ИМЕНИННИЦЫ»
+      =================================================================== */
+      (() => {
+        const wrap = document.getElementById('quest-stage-wrap');
+        const qCanvas = document.getElementById('quest-canvas');
+        const ctx = qCanvas.getContext('2d');
+        const ov = document.getElementById('quest-overlay');
+        const ctrls = document.getElementById('quest-controls');
+        const note = document.getElementById('quest-note');
+        const hudL = document.getElementById('quest-hud-left');
+        const hudR = document.getElementById('quest-hud-right');
+        const starsTxt = document.getElementById('quest-stars-text');
+
+        let W = 680, H = 360, t = 0, lastTs = 0, stage = 1, pts = [];
+        const done = { 1: false, 2: false, 3: false };
+        const gs = { started: false, caught: 0, target: 12, score: 0, combo: 1, px: 0.5, dir: 0, items: [], spawn: 0.4, drag: false };
+        const cs = { candles: [], blowHold: false, cd: 0, mic: false, stream: null, mCtx: null, an: null, buf: null };
+        const ds = { mode: 'rhythm', music: true, beatT: 0, idx: 0, energy: 0, score: 0, move: 'idle', moveT: 0, notes: [], fin: false };
+        let musicTimer = null;
+        let musicStep = 0;
+
+        const DANCE_CHORDS = [
+          [261.63, 329.63, 392.0, 493.88],
+          [220.0, 261.63, 329.63, 392.0],
+          [174.61, 220.0, 261.63, 329.63],
+          [196.0, 246.94, 293.66, 392.0]
+        ];
+
+        function stopDanceMusic() {
+          if (musicTimer) { clearInterval(musicTimer); musicTimer = null; }
+        }
+
+        function startDanceMusic() {
+          stopDanceMusic();
+          if (!ds.music || !soundOn || stage !== 3) return;
+          musicTimer = setInterval(() => {
+            if (!ds.music || !soundOn || stage !== 3) { stopDanceMusic(); return; }
+            try {
+              const ctx = getAudio();
+              if (!ctx || !audioMaster) return;
+              const now = ctx.currentTime;
+              const chord = DANCE_CHORDS[Math.floor(musicStep / 4) % DANCE_CHORDS.length];
+
+              const bass = ctx.createOscillator();
+              const bg = ctx.createGain();
+              bass.type = 'sine';
+              bass.frequency.setValueAtTime(chord[0] / 2, now);
+              bg.gain.setValueAtTime(0.0001, now);
+              bg.gain.linearRampToValueAtTime(0.055, now + 0.02);
+              bg.gain.exponentialRampToValueAtTime(0.0001, now + 0.36);
+              bass.connect(bg); bg.connect(audioMaster);
+              bass.start(now); bass.stop(now + 0.38);
+
+              if (musicStep % 4 === 0) {
+                chord.forEach((f) => {
+                  const o = ctx.createOscillator();
+                  const g = ctx.createGain();
+                  o.type = 'sine';
+                  o.frequency.setValueAtTime(f, now);
+                  g.gain.setValueAtTime(0.0001, now);
+                  g.gain.linearRampToValueAtTime(0.016, now + 0.05);
+                  g.gain.exponentialRampToValueAtTime(0.0001, now + 1.45);
+                  o.connect(g); g.connect(audioMaster);
+                  if (audioDelay) g.connect(audioDelay);
+                  o.start(now); o.stop(now + 1.5);
+                });
+              }
+
+              if (noiseBuf && musicStep % 2 === 1) {
+                const ns = ctx.createBufferSource();
+                ns.buffer = noiseBuf;
+                const hp = ctx.createBiquadFilter();
+                hp.type = 'highpass';
+                hp.frequency.setValueAtTime(3400, now);
+                const ng = ctx.createGain();
+                ng.gain.setValueAtTime(0.018, now);
+                ng.gain.exponentialRampToValueAtTime(0.0001, now + 0.055);
+                ns.connect(hp); hp.connect(ng); ng.connect(audioMaster);
+                ns.start(now); ns.stop(now + 0.07);
+              }
+
+              musicStep++;
+            } catch (e) {}
+          }, 420);
+        }
+
+        const MOVES = [
+          { id: 'twirl', label: 'Кружение', icon: 'rotate', c: '#4C8BE0', bg: '#EEF4FF', glow: 'rgba(76,139,224,0.45)', lane: 0 },
+          { id: 'jump', label: 'Прыжок', icon: 'arrowUp', c: '#8378E8', bg: '#F3F0FF', glow: 'rgba(131,120,232,0.45)', lane: 1 },
+          { id: 'wave', label: 'Волна', icon: 'wave', c: '#E58CB4', bg: '#FDF1F6', glow: 'rgba(229,140,180,0.45)', lane: 2 },
+          { id: 'star', label: 'Звезда', icon: 'star', c: '#38BDF8', bg: '#ECF9FF', glow: 'rgba(56,189,248,0.45)', lane: 3 }
+        ];
+
+        function initCandles() {
+          cs.candles = [];
+          for (let i = 0; i < 6; i++) cs.candles.push({ row: 0, i, n: 6, lit: true, smoke: 0 });
+          for (let i = 0; i < 5; i++) cs.candles.push({ row: 1, i, n: 5, lit: true, smoke: 0 });
+        }
+        initCandles();
+
+        function resizeQ() {
+          const r = wrap.getBoundingClientRect();
+          W = Math.max(260, Math.round(r.width || 680));
+          H = Math.max(280, Math.round(r.height || 360));
+          qCanvas.width = W;
+          qCanvas.height = H;
+        }
+        resizeQ();
+        window.addEventListener('resize', resizeQ);
+
+        function updateStars() {
+          const c = (done[1] ? 1 : 0) + (done[2] ? 1 : 0) + (done[3] ? 1 : 0);
+          starsTxt.textContent = `${c} / 3`;
+          document.querySelectorAll('.quest-tab').forEach(b => {
+            const s = Number(b.dataset.stage);
+            b.classList.toggle('active', s === stage);
+            b.classList.toggle('done', !!done[s]);
+          });
+        }
+
+        function updateHud() {
+          if (stage === 1) {
+            hudL.innerHTML = `<span class="hud-pill accent tabular">${ICONS.gift} ${gs.caught} / ${gs.target}</span>`;
+            hudR.innerHTML = `<span class="hud-pill tabular">Комбо x${gs.combo} · ${gs.score}</span>`;
+          } else if (stage === 2) {
+            const out = cs.candles.filter(c => !c.lit).length;
+            hudL.innerHTML = `<span class="hud-pill accent tabular">${ICONS.cake} ${out} / 11</span>`;
+            hudR.innerHTML = `<span class="hud-pill">${out === 11 ? 'Желание загадано' : 'Задуй все свечи'}</span>`;
+          } else {
+            hudL.innerHTML = `<span class="hud-pill accent tabular">${ICONS.music} ${Math.round(ds.energy)}%</span>`;
+            hudR.innerHTML = `<span class="hud-pill tabular">Очки: ${ds.score}</span>`;
+          }
+        }
+
+        function hideOv() { ov.classList.remove('visible'); ov.innerHTML = ''; }
+        function showOv(html) { ov.innerHTML = `<div class="quest-overlay-box">${html}</div>`; ov.classList.add('visible'); }
+
+        function burst(x, y, c = '#4C8BE0', n = 8) {
+          for (let i = 0; i < n; i++) {
+            const a = (Math.PI * 2 * i) / n + Math.random() * 0.4;
+            pts.push({ x, y, vx: Math.cos(a) * 90, vy: Math.sin(a) * 90 - 20, l: 0.7, c });
+          }
+        }
+
+        function stopMic() {
+          cs.mic = false;
+          try { if (cs.stream) cs.stream.getTracks().forEach(x => x.stop()); } catch (e) {}
+          try { if (cs.mCtx) cs.mCtx.close(); } catch (e) {}
+          cs.stream = null; cs.mCtx = null; cs.an = null;
+        }
+
+        async function toggleMic() {
+          if (cs.mic) { stopMic(); renderCtrls(); return; }
+          try {
+            if (!navigator.mediaDevices || !navigator.mediaDevices.getUserMedia) {
+              note.textContent = 'Микрофон не поддерживается в этом браузере. Используйте кнопку «Подуть»!';
+              return;
+            }
+            const stream = await navigator.mediaDevices.getUserMedia({ audio: true });
+            const AC = window.AudioContext || window.webkitAudioContext;
+            const mc = new AC();
+            const src = mc.createMediaStreamSource(stream);
+            const an = mc.createAnalyser();
+            an.fftSize = 256;
+            src.connect(an);
+            cs.stream = stream; cs.mCtx = mc; cs.an = an; cs.buf = new Uint8Array(an.frequencyBinCount); cs.mic = true;
+            renderCtrls();
+            note.textContent = 'Микрофон активен — подуйте в него!';
+          } catch (e) {
+            note.textContent = 'Доступ к микрофону закрыт. Задувайте свайпом или кнопкой «Подуть»!';
+          }
+        }
+
+        function candlePos(c) {
+          const rw = c.row === 0 ? Math.min(220, W * 0.62) : Math.min(180, W * 0.5);
+          const x = W / 2 - rw / 2 + (c.i / (c.n - 1)) * rw;
+          const y = H * 0.5 + (c.row === 0 ? -12 : 12);
+          return { x, y };
+        }
+
+        function blowOut(c) {
+          if (!c.lit) return;
+          c.lit = false; c.smoke = 1;
+          const p = candlePos(c);
+          burst(p.x, p.y - 24, '#DCEEFF', 6);
+          playBreath();
+          updateHud();
+          if (cs.candles.every(x => !x.lit) && !done[2]) {
+            done[2] = true; updateStars(); playChord();
+            launchConfetti(window.innerWidth / 2, window.innerHeight * 0.45, 42);
+            showOv(`<div class="squircle lav">${ICONS.sparkles}</div><h3 class="quest-overlay-title">Загадай желание!</h3><p style="font-size:14px;color:var(--text-secondary);">Все 11 свечей погашены!</p><button type="button" class="btn btn-primary" id="q-to3">На танцпол</button>`);
+            document.getElementById('q-to3').addEventListener('click', () => setStage(3));
+          }
+        }
+
+        function blowNext() {
+          const lit = cs.candles.filter(x => x.lit);
+          if (lit.length) blowOut(lit[0]);
+        }
+
+        function danceMove(id) {
+          if (ds.fin) return;
+          ds.move = id; ds.moveT = 0.55;
+          const m = MOVES.find(x => x.id === id);
+          let gain = 8;
+          if (ds.mode === 'rhythm') {
+            const idx = ds.notes.findIndex(n => !n.hit && n.move === id && n.pos > 0.62 && n.pos < 1.15);
+            if (idx !== -1) { ds.notes[idx].hit = true; gain = 18; ds.score += 150; }
+            else ds.score += 40;
+          } else ds.score += 60;
+          ds.energy = Math.min(100, ds.energy + gain);
+          burst(W / 2, H * 0.52, m ? m.c : '#4C8BE0', 10);
+          playTone(id === 'twirl' ? 523.25 : id === 'jump' ? 659.25 : id === 'wave' ? 587.33 : 783.99, 0.24, 0.032);
+          updateHud();
+          if (ds.energy >= 100 && !done[3]) {
+            done[3] = true; ds.fin = true; updateStars(); playChord();
+            launchConfetti(window.innerWidth / 2, window.innerHeight * 0.45, 50);
+            showOv(`<div class="squircle">${ICONS.star}</div><h3 class="quest-overlay-title">Звезда танцпола!</h3><p style="font-size:14px;color:var(--text-secondary);">Очки: <strong>${ds.score}</strong>. Квест пройден!</p><button type="button" class="btn btn-primary" id="q-replay">Сыграть снова</button>`);
+            document.getElementById('q-replay').addEventListener('click', () => {
+              gs.caught = 0; gs.score = 0; gs.combo = 1; gs.items = [];
+              initCandles();
+              ds.energy = 0; ds.score = 0; ds.notes = []; ds.fin = false;
+              done[1] = done[2] = done[3] = false;
+              setStage(1);
+            });
+          }
+        }
+
+        function renderCtrls() {
+          ctrls.innerHTML = ''; note.textContent = '';
+          if (stage === 1) {
+            ctrls.innerHTML = `<div class="quest-grid-2"><button type="button" class="q-btn" id="ql">${ICONS.arrowLeft}<span>Влево</span></button><button type="button" class="q-btn" id="qr"><span>Вправо</span>${ICONS.arrowRight}</button></div>`;
+            note.textContent = 'Перетаскивайте именинницу, жмите кнопки или клавиши ← →.';
+            const bind = (id, d) => {
+              const el = document.getElementById(id);
+              el.addEventListener('pointerdown', (e) => { e.preventDefault(); gs.dir = d; el.classList.add('active'); });
+              ['pointerup', 'pointerleave', 'pointercancel'].forEach(ev => el.addEventListener(ev, () => { if (gs.dir === d) gs.dir = 0; el.classList.remove('active'); }));
+            };
+            bind('ql', -1); bind('qr', 1);
+          } else if (stage === 2) {
+            ctrls.innerHTML = `<button type="button" class="btn btn-primary" id="qb" style="min-height:42px;">${ICONS.wind}<span>Подуть</span></button><button type="button" class="q-btn ${cs.mic ? 'active' : ''}" id="qm">${ICONS.mic}<span>${cs.mic ? 'Микрофон вкл' : 'Через микрофон'}</span></button><button type="button" class="q-btn" id="qre">Зажечь снова</button>`;
+            note.textContent = 'Свайпайте по огню, зажмите «Подуть» или включите микрофон.';
+            const b = document.getElementById('qb');
+            b.addEventListener('pointerdown', () => { cs.blowHold = true; blowNext(); });
+            ['pointerup', 'pointerleave', 'pointercancel'].forEach(ev => b.addEventListener(ev, () => { cs.blowHold = false; }));
+            document.getElementById('qm').addEventListener('click', toggleMic);
+            document.getElementById('qre').addEventListener('click', () => { initCandles(); done[2] = false; hideOv(); updateStars(); updateHud(); });
+          } else {
+            ctrls.innerHTML = `
+              <div style="display:flex;gap:8px;justify-content:center;flex-wrap:wrap;width:100%;">
+                <button type="button" class="q-btn ${ds.mode === 'rhythm' ? 'active' : ''}" id="qmr" style="min-height:36px;">Медленный ритм</button>
+                <button type="button" class="q-btn ${ds.mode === 'free' ? 'active' : ''}" id="qmf" style="min-height:36px;">Фристайл</button>
+                <button type="button" class="q-btn ${ds.music ? 'active' : ''}" id="qmus" style="min-height:36px;">${ds.music ? ICONS.soundOn : ICONS.soundOff}<span>${ds.music ? 'Музыка: вкл' : 'Музыка: выкл'}</span></button>
+              </div>
+              <div class="quest-grid-4">${MOVES.map(m => `<button type="button" class="q-btn dance-lane-btn" data-mv="${m.id}" style="--lane-color:${m.c};--lane-bg:${m.bg};--lane-glow:${m.glow};border-color:${m.c}66;">${ICONS[m.icon]}<span>${m.label}</span></button>`).join('')}</div>`;
+            note.textContent = ds.mode === 'rhythm' ? 'Когда кружок дойдёт до кольца внизу — нажми кнопку такого же цвета!' : 'Режим фристайла — нажимай любые кнопки, чтобы Элина танцевала!';
+            document.getElementById('qmr').addEventListener('click', () => { ds.mode = 'rhythm'; renderCtrls(); });
+            document.getElementById('qmf').addEventListener('click', () => { ds.mode = 'free'; ds.notes = []; renderCtrls(); });
+            document.getElementById('qmus').addEventListener('click', () => {
+              ds.music = !ds.music;
+              if (ds.music) startDanceMusic(); else stopDanceMusic();
+              renderCtrls();
+            });
+            ctrls.querySelectorAll('[data-mv]').forEach(el => el.addEventListener('click', () => danceMove(el.dataset.mv)));
+          }
+        }
+
+        function showGiftStartOverlay() {
+          showOv(`<div class="squircle">${ICONS.gift}</div><h3 class="quest-overlay-title">Квест именинницы</h3><p style="font-size:14px;color:var(--text-secondary);">Собери 12 подарков, задуй 11 свечей и зажги под музыку на танцполе!</p><button type="button" class="btn btn-primary" id="q-start-btn">${ICONS.sparkles}<span>Начать игру</span></button>`);
+          const startBtn = document.getElementById('q-start-btn');
+          if (startBtn) startBtn.addEventListener('click', () => {
+            gs.started = true;
+            hideOv();
+            playChord();
+          });
+        }
+
+        function setStage(n) {
+          if (stage === 2 && n !== 2) stopMic();
+          if (stage === 3 && n !== 3) stopDanceMusic();
+          stage = n; pts = []; hideOv(); updateStars(); updateHud(); renderCtrls();
+          if (stage === 1 && !gs.started && !done[1]) showGiftStartOverlay();
+          if (stage === 3 && ds.music) startDanceMusic();
+        }
+
+        document.querySelectorAll('.quest-tab').forEach(b => b.addEventListener('click', () => setStage(Number(b.dataset.stage))));
+
+        qCanvas.addEventListener('pointerdown', (e) => {
+          const r = qCanvas.getBoundingClientRect();
+          const x = (e.clientX - r.left) * (W / r.width);
+          const y = (e.clientY - r.top) * (H / r.height);
+          if (stage === 1) { gs.drag = true; gs.px = Math.max(0.1, Math.min(0.9, x / W)); }
+          else if (stage === 2) cs.candles.forEach(c => { const p = candlePos(c); if (Math.hypot(x - p.x, y - (p.y - 24)) < 28) blowOut(c); });
+          else if (stage === 3) {
+            const laneIdx = Math.min(3, Math.max(0, Math.floor((x / W) * 4)));
+            danceMove(MOVES[laneIdx].id);
+          }
+        });
+        qCanvas.addEventListener('pointermove', (e) => {
+          const r = qCanvas.getBoundingClientRect();
+          const x = (e.clientX - r.left) * (W / r.width);
+          const y = (e.clientY - r.top) * (H / r.height);
+          if (stage === 1 && gs.drag) gs.px = Math.max(0.1, Math.min(0.9, x / W));
+          else if (stage === 2 && (e.buttons === 1 || e.pointerType === 'touch')) cs.candles.forEach(c => { const p = candlePos(c); if (Math.hypot(x - p.x, y - (p.y - 24)) < 30) blowOut(c); });
+        });
+        qCanvas.addEventListener('pointerup', () => { gs.drag = false; });
+
+        window.addEventListener('keydown', (e) => {
+          if (['INPUT', 'TEXTAREA'].includes(document.activeElement.tagName)) return;
+          if (stage === 1) { if (e.key === 'ArrowLeft') gs.dir = -1; if (e.key === 'ArrowRight') gs.dir = 1; }
+        });
+        window.addEventListener('keyup', (e) => { if (e.key === 'ArrowLeft' || e.key === 'ArrowRight') gs.dir = 0; });
+
+        function drawGirl(x, y, sc, pose) {
+          ctx.save();
+          ctx.translate(x, y + Math.sin(t * 3.5) * 2.5 - (pose === 'jump' ? 22 : 0));
+          ctx.scale(pose === 'twirl' ? Math.cos(t * 10) * sc : sc, sc);
+
+          const hairSway = Math.sin(t * 4.2) * 3;
+          ctx.fillStyle = '#B89262';
+          ctx.beginPath();
+          ctx.moveTo(-14, -28);
+          ctx.quadraticCurveTo(-22, -4, -18 + hairSway, 16);
+          ctx.lineTo(18 + hairSway, 16);
+          ctx.quadraticCurveTo(22, -4, 14, -28);
+          ctx.closePath();
+          ctx.fill();
+
+          const dg = ctx.createLinearGradient(-22, -10, 22, 26);
+          dg.addColorStop(0, '#DCEEFF');
+          dg.addColorStop(0.5, '#9DCBF2');
+          dg.addColorStop(1, '#CFE5FA');
+          ctx.fillStyle = dg;
+          ctx.strokeStyle = '#6A94CC';
+          ctx.lineWidth = 1.4;
+          ctx.beginPath();
+          ctx.moveTo(-9, -10);
+          ctx.lineTo(9, -10);
+          ctx.lineTo(25, 25);
+          ctx.lineTo(-25, 25);
+          ctx.closePath();
+          ctx.fill();
+          ctx.stroke();
+
+          for (let i = 0; i < 14; i++) {
+            const sx = -16 + ((i * 11) % 33) * (0.4 + (i % 4) * 0.16);
+            const sy = -4 + (i * 2.1);
+            const tw = Math.sin(t * 7 + i * 1.9) * 0.5 + 0.5;
+            ctx.fillStyle = tw > 0.55 ? '#FFFFFF' : '#E0F2FE';
+            ctx.globalAlpha = 0.45 + tw * 0.55;
+            ctx.beginPath();
+            ctx.arc(sx, sy, 1.3 + tw * 1.2, 0, Math.PI * 2);
+            ctx.fill();
+          }
+          ctx.globalAlpha = 1;
+
+          ctx.fillStyle = '#FADBC7';
+          ctx.beginPath();
+          ctx.arc(0, -24, 13.5, 0, Math.PI * 2);
+          ctx.fill();
+
+          ctx.fillStyle = '#C9A472';
+          ctx.beginPath();
+          ctx.arc(0, -27, 14, Math.PI * 0.96, Math.PI * 2.04);
+          ctx.fill();
+          ctx.strokeStyle = '#E5CFA8';
+          ctx.lineWidth = 1.6;
+          ctx.beginPath();
+          ctx.arc(-5, -31, 6, Math.PI * 1.15, Math.PI * 1.65);
+          ctx.stroke();
+
+          ctx.strokeStyle = '#334155';
+          ctx.lineWidth = 1.1;
+          ctx.beginPath();
+          ctx.arc(-5, -23.5, 4.2, 0, Math.PI * 2);
+          ctx.stroke();
+          ctx.beginPath();
+          ctx.arc(5, -23.5, 4.2, 0, Math.PI * 2);
+          ctx.stroke();
+          ctx.beginPath();
+          ctx.moveTo(-0.8, -23.5);
+          ctx.lineTo(0.8, -23.5);
+          ctx.stroke();
+
+          ctx.fillStyle = '#1E293B';
+          ctx.beginPath();
+          ctx.arc(-5, -23.5, 1.5, 0, Math.PI * 2);
+          ctx.arc(5, -23.5, 1.5, 0, Math.PI * 2);
+          ctx.fill();
+
+          ctx.fillStyle = 'rgba(244, 143, 177, 0.42)';
+          ctx.beginPath();
+          ctx.ellipse(-8.5, -20.5, 2.6, 1.5, 0, 0, Math.PI * 2);
+          ctx.ellipse(8.5, -20.5, 2.6, 1.5, 0, 0, Math.PI * 2);
+          ctx.fill();
+
+          ctx.strokeStyle = '#B85C75';
+          ctx.lineWidth = 1.6;
+          ctx.lineCap = 'round';
+          ctx.beginPath();
+          ctx.arc(0, -19.8, 4.8, 0.2, Math.PI - 0.2);
+          ctx.stroke();
+
+          ctx.restore();
+        }
+
+        function loop(ts) {
+          const dt = Math.min(0.05, (ts - lastTs) / 1000 || 0.016);
+          lastTs = ts; t += dt;
+          const dark = document.documentElement.getAttribute('data-theme') === 'dark';
+          ctx.fillStyle = dark ? '#16203A' : '#F3F7FD';
+          ctx.fillRect(0, 0, W, H);
+
+          if (stage === 1) {
+            if (gs.started) {
+              if (gs.dir) gs.px = Math.max(0.1, Math.min(0.9, gs.px + gs.dir * dt * 0.72));
+              if (gs.caught < gs.target) {
+                gs.spawn -= dt;
+                if (gs.spawn <= 0) {
+                  gs.items.push({ x: (0.1 + Math.random() * 0.8) * W, y: -24, sp: 115 + Math.random() * 50, star: Math.random() < 0.22, c: Math.random() < 0.5 ? '#4C8BE0' : '#8378E8' });
+                  gs.spawn = 0.82;
+                }
+              }
+            }
+            const px = gs.px * W, py = H - 56;
+            for (let i = gs.items.length - 1; i >= 0; i--) {
+              const g = gs.items[i]; g.y += g.sp * dt;
+              if (Math.hypot(g.x - px, g.y - py) < 42) {
+                gs.caught = Math.min(gs.target, gs.caught + (g.star ? 2 : 1));
+                gs.score += (g.star ? 250 : 100) * gs.combo;
+                gs.combo = Math.min(4, gs.combo + 1);
+                burst(g.x, g.y, g.c, 8); playTone(500 + gs.combo * 70, 0.12, 0.03);
+                gs.items.splice(i, 1); updateHud();
+                if (gs.caught >= gs.target && !done[1]) {
+                  done[1] = true; updateStars(); playChord();
+                  showOv(`<div class="squircle">${ICONS.gift}</div><h3 class="quest-overlay-title">Подарки собраны!</h3><p style="font-size:14px;color:var(--text-secondary);">Очки: <strong>${gs.score}</strong>. Пора задуть 11 свечей!</p><button type="button" class="btn btn-primary" id="q-to2">Задуть свечи</button>`);
+                  document.getElementById('q-to2').addEventListener('click', () => setStage(2));
+                }
+                continue;
+              }
+              if (g.y > H + 30) { gs.items.splice(i, 1); continue; }
+              ctx.fillStyle = g.star ? '#FDE68A' : g.c;
+              ctx.fillRect(g.x - 13, g.y - 11, 26, 22);
+              ctx.fillStyle = '#FFFFFF';
+              ctx.fillRect(g.x - 2.5, g.y - 11, 5, 22);
+              ctx.fillRect(g.x - 13, g.y - 2.5, 26, 5);
+            }
+            drawGirl(px, py, 1, 'idle');
+          } else if (stage === 2) {
+            if (cs.mic && cs.an && cs.buf) {
+              cs.an.getByteFrequencyData(cs.buf);
+              let sum = 0; for (let i = 0; i < cs.buf.length; i++) sum += cs.buf[i];
+              if (sum / cs.buf.length > 52) { cs.cd -= dt; if (cs.cd <= 0) { blowNext(); cs.cd = 0.25; } }
+            }
+            if (cs.blowHold) { cs.cd -= dt; if (cs.cd <= 0) { blowNext(); cs.cd = 0.22; } }
+
+            const cx = W / 2, by = H * 0.78;
+            const lw = Math.min(240, W * 0.62);
+            ctx.fillStyle = '#FFFFFF'; ctx.fillRect(cx - lw / 2, by - 56, lw, 60);
+            ctx.fillStyle = '#C4BAF5'; ctx.fillRect(cx - lw * 0.4, by - 104, lw * 0.8, 52);
+            ctx.fillStyle = '#DCEEFF'; ctx.fillRect(cx - lw * 0.4, by - 106, lw * 0.8, 16);
+
+            cs.candles.forEach((c, idx) => {
+              const p = candlePos(c);
+              ctx.fillStyle = idx % 2 === 0 ? '#4C8BE0' : '#8378E8';
+              ctx.fillRect(p.x - 3.5, p.y - 22, 7, 24);
+              if (c.lit) {
+                const fl = Math.sin(t * 14 + idx) * 2;
+                ctx.fillStyle = '#F59E0B';
+                ctx.beginPath(); ctx.ellipse(p.x + fl * 0.3, p.y - 31, 4.5, 8, 0, 0, Math.PI * 2); ctx.fill();
+              } else if (c.smoke > 0) {
+                c.smoke = Math.max(0, c.smoke - dt * 0.5);
+                ctx.strokeStyle = `rgba(148,163,184,${c.smoke})`;
+                ctx.beginPath(); ctx.moveTo(p.x, p.y - 24); ctx.lineTo(p.x + 8, p.y - 46); ctx.stroke();
+              }
+            });
+          } else {
+            if (ds.moveT > 0) { ds.moveT -= dt; if (ds.moveT <= 0) ds.move = 'idle'; }
+            if (!ds.fin && ds.mode === 'rhythm') {
+              ds.beatT -= dt;
+              if (ds.beatT <= 0) {
+                ds.beatT = 1.65; ds.idx++;
+                const m = MOVES[ds.idx % MOVES.length];
+                ds.notes.push({ move: m.id, lane: m.lane, c: m.c, l: m.label[0], pos: 0, hit: false });
+              }
+            }
+            ctx.strokeStyle = 'rgba(76,139,224,0.3)';
+            ctx.lineWidth = 2;
+            ctx.beginPath(); ctx.ellipse(W / 2, H * 0.72, 92, 18, 0, 0, Math.PI * 2); ctx.stroke();
+            drawGirl(W / 2, H * 0.56, 1.25, ds.move);
+
+            const dy = Math.abs(Math.sin(t * 5)) * 10;
+            ctx.fillStyle = '#DCEEFF'; ctx.strokeStyle = '#7F96BA'; ctx.lineWidth = 1.2;
+            ctx.beginPath(); ctx.ellipse(W * 0.78, H * 0.66 - dy, 15, 8.5, 0, 0, Math.PI * 2); ctx.fill(); ctx.stroke();
+            ctx.beginPath(); ctx.ellipse(W * 0.78 + 13, H * 0.66 - 11 - dy, 8.5, 5.5, 0.2, 0, Math.PI * 2); ctx.fill(); ctx.stroke();
+
+            const activeLanes = [false, false, false, false];
+            if (ds.mode === 'rhythm') {
+              const laneW = W / 4;
+              const targetY = H - 36;
+              for (let k = 0; k < 4; k++) {
+                const lx = laneW * k + laneW / 2;
+                ctx.strokeStyle = MOVES[k].c + '33';
+                ctx.lineWidth = 2;
+                ctx.beginPath(); ctx.moveTo(lx, 12); ctx.lineTo(lx, targetY); ctx.stroke();
+                ctx.strokeStyle = MOVES[k].c;
+                ctx.lineWidth = 3;
+                ctx.beginPath(); ctx.arc(lx, targetY, 17, 0, Math.PI * 2); ctx.stroke();
+                ctx.fillStyle = MOVES[k].c + '22';
+                ctx.fill();
+              }
+              for (let i = ds.notes.length - 1; i >= 0; i--) {
+                const n = ds.notes[i];
+                n.pos += dt * 0.30;
+                if (n.hit || n.pos > 1.15) { ds.notes.splice(i, 1); continue; }
+                const lx = laneW * n.lane + laneW / 2;
+                const ny = 18 + (targetY - 18) * n.pos;
+                if (n.pos > 0.62 && n.pos < 1.12) activeLanes[n.lane] = true;
+                ctx.fillStyle = n.c;
+                ctx.beginPath(); ctx.arc(lx, ny, 14, 0, Math.PI * 2); ctx.fill();
+                ctx.strokeStyle = '#FFFFFF'; ctx.lineWidth = 2; ctx.stroke();
+                ctx.fillStyle = '#FFFFFF'; ctx.font = '700 11px Onest, sans-serif'; ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
+                ctx.fillText(n.l, lx, ny);
+              }
+            }
+            ctrls.querySelectorAll('.dance-lane-btn').forEach((btn, idx) => {
+              btn.classList.toggle('pulse-hit', !!activeLanes[idx]);
+            });
+          }
+
+          for (let i = pts.length - 1; i >= 0; i--) {
+            const p = pts[i]; p.x += p.vx * dt; p.y += p.vy * dt; p.l -= dt;
+            if (p.l <= 0) { pts.splice(i, 1); continue; }
+            ctx.globalAlpha = p.l; ctx.fillStyle = p.c;
+            ctx.beginPath(); ctx.arc(p.x, p.y, 4, 0, Math.PI * 2); ctx.fill();
+            ctx.globalAlpha = 1;
+          }
+          requestAnimationFrame(loop);
+        }
+        setStage(1);
+        requestAnimationFrame(loop);
+      })();
+
+      /* ===================================================================
+         13. RSVP, УВЕДОМЛЕНИЕ В TELEGRAM И VIP-БИЛЕТ
+      =================================================================== */
+      document.querySelectorAll('.status-pill').forEach(p => p.addEventListener('click', () => {
+        document.querySelectorAll('.status-pill').forEach(x => x.classList.remove('active'));
+        p.classList.add('active');
+        rsvpStatus = p.dataset.status;
+      }));
+
+      async function sendTelegramNotification(d) {
+        const statusEl = document.getElementById('rsvp-tg-status');
+        const statusTextEl = document.getElementById('rsvp-tg-status-text');
+        if (!TG_BOT_TOKEN || !TG_CHAT_ID) return;
+        const dt = formatDate(state.start);
+        const msg = [
+          `Новое подтверждение на ДР ${state.celebrantGen || state.celebrant} (${state.age || '11'} лет)!`,
+          ``,
+          `Гость: ${d.name}`,
+          `Статус: ${d.status}`,
+          `Пожелание/трек: ${d.track || '—'}`,
+          `Дата: ${dt.full}, ${dt.time}–19:00`,
+          `Код билета: ${d.code}`
+        ].join('\n');
+
+        try {
+          const res = await fetch(`https://api.telegram.org/bot${TG_BOT_TOKEN}/sendMessage`, {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify({
+              chat_id: TG_CHAT_ID,
+              text: msg
+            })
+          });
+          if (res.ok) {
+            statusTextEl.textContent = 'Уведомление успешно отправлено организаторам в Telegram!';
+            statusEl.classList.add('visible');
+          } else {
+            statusTextEl.textContent = 'Билет готов! Если нужно, продублируйте ответ кнопкой Telegram ниже.';
+            statusEl.classList.add('visible');
+          }
+        } catch (err) {
+          statusTextEl.textContent = 'Билет готов! Можно дополнительно отправить ответ кнопкой Telegram ниже.';
+          statusEl.classList.add('visible');
+        }
+      }
+
+      document.getElementById('rsvp-form').addEventListener('submit', (e) => {
+        e.preventDefault();
+        const name = document.getElementById('rsvp-name').value.trim();
+        if (!name) {
+          showToast('Укажите имя гостя', 'close');
+          document.getElementById('rsvp-name').focus();
+          return;
+        }
+        const track = document.getElementById('rsvp-track').value.trim();
+        const num = String(1000 + Math.floor(Math.random() * 9000));
+        rsvpData = {
+          name,
+          status: rsvpStatus,
+          track,
+          code: `EL-${state.age || '11'}-${num}`
+        };
+        try { localStorage.setItem(RSVP_KEY, JSON.stringify(rsvpData)); } catch (er) {}
+        renderTicket(rsvpData);
+        playChord();
+        launchConfetti(window.innerWidth / 2, window.innerHeight * 0.6, 36);
+        showToast('VIP-билет готов! Отправляем уведомление…');
+        sendTelegramNotification(rsvpData);
+        document.getElementById('ticket-wrap').scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+      });
+
+      function renderBarcode(code) {
+        const svg = document.getElementById('t-barcode');
+        let x = 2, h = '';
+        for (let i = 0; i < 36; i++) {
+          const w = ((code.charCodeAt(i % code.length) + i * 7) % 3) + 1.5;
+          h += `<rect x="${x}" y="4" width="${w}" height="36" fill="currentColor" opacity="${i % 4 === 0 ? 0.45 : 0.9}" />`;
+          x += w + ((i % 3 === 0) ? 2.5 : 1.5);
+          if (x > 152) break;
+        }
+        svg.innerHTML = h;
+      }
+
+      function renderTicket(d) {
+        const dt = formatDate(state.start);
+        document.getElementById('t-badge').textContent = `Пропуск · ${state.age || '11'} лет`;
+        document.getElementById('t-event').textContent = `День рождения ${state.celebrantGen || state.celebrant}`;
+        document.getElementById('t-guest').textContent = d.name;
+        document.getElementById('t-status').textContent = d.status;
+        document.getElementById('t-datetime').textContent = `${dt.full}, ${dt.time} – 19:00`;
+        document.getElementById('t-place').textContent = state.place;
+        document.getElementById('t-track').textContent = d.track || 'До встречи!';
+        document.getElementById('t-code').textContent = d.code;
+        document.getElementById('t-code-inline').textContent = d.code;
+        renderBarcode(d.code);
+        document.getElementById('ticket-wrap').classList.add('visible');
+      }
+
+      function buildConfirmText() {
+        if (!rsvpData) return '';
+        const dt = formatDate(state.start);
+        return `Подтверждение на день рождения ${state.celebrantGen || state.celebrant} (${dt.full}, ${dt.time}–19:00).\nГость: ${rsvpData.name}\nСтатус: ${rsvpData.status}\nПожелание/трек: ${rsvpData.track || '—'}\nКод билета: ${rsvpData.code}`;
+      }
+
+      function downloadTicketPng() {
+        if (!rsvpData) return;
+        try {
+          const c = document.createElement('canvas');
+          c.width = 1200; c.height = 600;
+          const x = c.getContext('2d');
+          const bg = x.createLinearGradient(0, 0, 1200, 600);
+          bg.addColorStop(0, '#F6F8FC'); bg.addColorStop(0.5, '#E5F0FF'); bg.addColorStop(1, '#F3EDFF');
+          x.fillStyle = bg; x.fillRect(0, 0, 1200, 600);
+          x.fillStyle = '#FFFFFF';
+          x.strokeStyle = 'rgba(76,139,224,0.35)'; x.lineWidth = 4;
+          x.beginPath(); x.roundRect(38, 38, 1124, 524, 34); x.fill(); x.stroke();
+          x.setLineDash([12, 10]); x.beginPath(); x.moveTo(860, 48); x.lineTo(860, 552); x.stroke(); x.setLineDash([]);
+          x.fillStyle = '#4C8BE0'; x.font = '700 22px Onest, sans-serif';
+          x.textAlign = 'left';
+          x.fillText(`ИМЕННОЙ VIP-БИЛЕТ · ${state.age || '11'} ЛЕТ`, 84, 112, 740);
+          x.fillStyle = '#162032'; x.font = '700 50px Georgia, serif';
+          x.fillText(`День рождения ${state.celebrantGen || state.celebrant}`, 84, 178, 740);
+          x.fillStyle = '#475569'; x.font = '600 20px Onest, sans-serif';
+          x.fillText('ГОСТЬ', 84, 260);
+          x.fillStyle = '#162032'; x.font = '700 34px Onest, sans-serif';
+          x.fillText(String(rsvpData.name || '').slice(0, 34), 84, 304, 740);
+          x.fillStyle = '#475569'; x.font = '600 20px Onest, sans-serif';
+          x.fillText('ДАТА И ВРЕМЯ', 84, 376);
+          x.fillStyle = '#162032'; x.font = '600 26px Onest, sans-serif';
+          x.fillText(`${formatDate(state.start).full}, 15:00 – 19:00`, 84, 414, 740);
+          x.fillStyle = '#475569'; x.font = '600 20px Onest, sans-serif';
+          x.fillText('МЕСТО И ДРЕСС-КОД', 84, 476);
+          x.fillStyle = '#162032'; x.font = '600 22px Onest, sans-serif';
+          x.fillText(`${state.place}: ${String(state.addr || '').slice(0, 62)}`, 84, 512, 740);
+          x.fillStyle = '#8378E8'; x.font = '700 22px Onest, sans-serif';
+          x.textAlign = 'center'; x.fillText('КОНТРОЛЬ ВХОДА', 1010, 148);
+          x.fillStyle = '#162032'; x.font = '700 26px Onest, sans-serif';
+          x.fillText(rsvpData.code, 1010, 492);
+          let bx = 910;
+          for (let i = 0; i < 36; i++) {
+            const bw = ((rsvpData.code.charCodeAt(i % rsvpData.code.length) + i * 7) % 4) + 2;
+            x.fillStyle = i % 4 === 0 ? '#8378E8' : '#162032';
+            x.fillRect(bx, 220, bw, 220);
+            bx += bw + 4;
+            if (bx > 1105) break;
+          }
+          const a = document.createElement('a');
+          a.href = c.toDataURL('image/png');
+          a.download = `bilet-elina-11.png`;
+          document.body.appendChild(a);
+          a.click();
+          document.body.removeChild(a);
+          showToast('Билет сохранён в PNG!');
+        } catch (e) { showToast('Не удалось скачать PNG', 'close'); }
+      }
+
+      document.getElementById('btn-download-ticket').addEventListener('click', downloadTicketPng);
+      document.getElementById('btn-confirm-copy').addEventListener('click', () => copyText(buildConfirmText(), 'Ответ скопирован!'));
+      document.getElementById('btn-confirm-tg').addEventListener('click', () => {
+        const txt = encodeURIComponent(buildConfirmText());
+        const user = (state.orgTg || 'ElinaHappyBirthdayBot').replace(/^@/, '').trim();
+        const url = user ? `https://t.me/${user}?text=${txt}` : `https://t.me/share/url?url=${encodeURIComponent(location.href)}&text=${txt}`;
+        window.open(url, '_blank', 'noopener');
+      });
+      document.getElementById('btn-confirm-mail').addEventListener('click', () => {
+        const email = (state.orgEmail || '').trim();
+        const subj = encodeURIComponent(`Подтверждение на ДР ${state.celebrantGen || state.celebrant} — ${rsvpData ? rsvpData.name : ''}`);
+        const body = encodeURIComponent(buildConfirmText());
+        location.href = `mailto:${email}?subject=${subj}&body=${body}`;
+      });
+
+      document.getElementById('btn-print-ticket').addEventListener('click', () => window.print());
+      document.getElementById('btn-edit-rsvp').addEventListener('click', () => {
+        document.getElementById('rsvp-name').focus();
+        document.getElementById('ticket-wrap').classList.remove('visible');
+        document.getElementById('rsvp-tg-status').classList.remove('visible');
+      });
+
+      const ticketEl = document.getElementById('printable-ticket');
+      ticketEl.addEventListener('pointermove', (e) => {
+        const r = ticketEl.getBoundingClientRect();
+        ticketEl.style.setProperty('--mx', `${e.clientX - r.left}px`);
+        ticketEl.style.setProperty('--my', `${e.clientY - r.top}px`);
+      });
+
+      /* ===================================================================
+         14. РЕДАКТОР «НАСТРОИТЬ»
+      =================================================================== */
+      const drawer = document.getElementById('drawer');
+      const dOv = document.getElementById('drawer-overlay');
+
+      function renderEdSchedule() {
+        const box = document.getElementById('ed-schedule');
+        box.innerHTML = '';
+        (state.schedule || []).forEach((it, i) => {
+          const row = document.createElement('div');
+          row.className = 'ed-sch-item';
+          row.innerHTML = `
+            <div class="ed-sch-top">
+              <input type="text" class="input tabular" style="min-height:38px;padding:6px 8px;" value="${escapeHtml(it.time)}" data-f="time" data-i="${i}" />
+              <input type="text" class="input" style="min-height:38px;padding:6px 10px;" value="${escapeHtml(it.title)}" data-f="title" data-i="${i}" />
+              <button type="button" class="tb-btn" data-del="${i}" aria-label="Удалить" style="padding:0 4px;">${ICONS.close}</button>
+            </div>
+            <input type="text" class="input" style="min-height:38px;padding:6px 10px;" value="${escapeHtml(it.desc)}" data-f="desc" data-i="${i}" />
+          `;
+          box.appendChild(row);
+        });
+        box.querySelectorAll('input').forEach(inp => inp.addEventListener('input', () => {
+          state.schedule[Number(inp.dataset.i)][inp.dataset.f] = inp.value;
+          saveState(); renderAll();
+        }));
+        box.querySelectorAll('[data-del]').forEach(btn => btn.addEventListener('click', () => {
+          state.schedule.splice(Number(btn.dataset.del), 1);
+          saveState(); renderAll(); renderEdSchedule();
+        }));
+      }
+
+      function fillEditor() {
+        document.getElementById('ed-celebrant').value = state.celebrant;
+        document.getElementById('ed-celebrant-gen').value = state.celebrantGen;
+        document.getElementById('ed-age').value = state.age;
+        document.getElementById('ed-guest').value = state.guest;
+        document.getElementById('ed-start').value = state.start;
+        document.getElementById('ed-place').value = state.place;
+        document.getElementById('ed-addr').value = state.addr;
+        document.getElementById('ed-cover-gif').value = state.coverGif || '';
+        document.getElementById('ed-org-tg').value = state.orgTg || '';
+        document.getElementById('ed-org-email').value = state.orgEmail || '';
+        document.getElementById('ed-greeting').value = state.greeting;
+        document.getElementById('ed-secret').value = state.secret;
+        renderEdSchedule();
+      }
+      [['ed-celebrant', 'celebrant'], ['ed-celebrant-gen', 'celebrantGen'], ['ed-age', 'age'], ['ed-guest', 'guest'], ['ed-start', 'start'], ['ed-place', 'place'], ['ed-addr', 'addr'], ['ed-cover-gif', 'coverGif'], ['ed-org-tg', 'orgTg'], ['ed-org-email', 'orgEmail'], ['ed-greeting', 'greeting'], ['ed-secret', 'secret']].forEach(([id, key]) => {
+        document.getElementById(id).addEventListener('input', (e) => {
+          state[key] = e.target.value;
+          saveState(); renderAll();
+        });
+      });
+
+      document.getElementById('ed-cover-file').addEventListener('change', (e) => {
+        const file = e.target.files && e.target.files[0];
+        if (!file) return;
+        const r = new FileReader();
+        r.onload = () => {
+          state.coverGif = String(r.result || '');
+          document.getElementById('ed-cover-gif').value = file.name;
+          renderAll();
+          showToast('Обложка загружена!');
+        };
+        r.readAsDataURL(file);
+      });
+
+      function openEditor() {
+        fillEditor();
+        drawer.classList.add('open');
+        dOv.classList.add('open');
+      }
+
+      function closeEditor() {
+        drawer.classList.remove('open');
+        dOv.classList.remove('open');
+      }
+
+      document.getElementById('editor-open').addEventListener('click', openEditor);
+      document.getElementById('editor-close').addEventListener('click', closeEditor);
+      document.getElementById('ed-done').addEventListener('click', closeEditor);
+      dOv.addEventListener('click', closeEditor);
+
+      document.getElementById('ed-add-sch').addEventListener('click', () => {
+        state.schedule.push({ time: '19:30', icon: 'sparkles', title: 'Новый пункт', desc: 'Описание этапа вечера.' });
+        saveState(); renderAll(); renderEdSchedule();
+      });
+
+      document.getElementById('ed-reset').addEventListener('click', () => {
+        state = JSON.parse(JSON.stringify(DEFAULT_DATA));
+        saveState(); renderAll(); fillEditor();
+        showToast('Настройки сброшены');
+      });
+
+      document.getElementById('ed-copy-link').addEventListener('click', () => {
+        try {
+          const url = `${location.origin}${location.pathname}#data=${encodeHash(state)}`;
+          copyText(url, 'Ссылка скопирована!');
+        } catch (e) { showToast('Не удалось создать ссылку', 'close'); }
+      });
+
+      window.addEventListener('resize', () => { resizeCf(); if (!scDone) initScratch(); });
+      window.addEventListener('load', () => {
+        scrollToTopNow();
+        renderAll();
+        initScratch();
+        setInterval(updateCountdown, 1000);
+        requestAnimationFrame(drawSphere);
+      });
+    })();
+  </script>
+</body>
+</html>
